@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#05090d" />
+<title>SNAP CALL — Cloud9 × JetBrains booth mini-game</title>
+<meta name="description" content="A 30-second booth mini-game: enemies flash on a tactical map for half a second, then vanish. Click where they were. Your score is how close you got." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23050b10'/%3E%3Cpath d='M16 6l8 20H8z' fill='%23ff7a1a'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div id="stage" class="state-attract">
+  <canvas id="game" aria-label="SNAP CALL play field"></canvas>
+
+  <!-- ============ HUD (play only) ============ -->
+  <header id="hud" class="layer" aria-hidden="true">
+    <div class="hud-block left">
+      <div class="label">ROUND</div>
+      <div class="round"><b id="hud-round">1</b><span>/6</span></div>
+      <div class="pips" id="pips"></div>
+    </div>
+    <div class="hud-block center">
+      <div id="phase" class="phase">READY</div>
+      <div class="bar"><i id="clock-fill"></i></div>
+      <div class="sub"><span id="clock-text">30.0</span><span class="unit">s</span><span class="sep">·</span><span id="session-time">MATCH CLOCK</span></div>
+    </div>
+    <div class="hud-block right">
+      <div class="label">SCORE</div>
+      <div class="score" id="hud-score">0</div>
+      <div class="hud-combo" id="hud-combo" aria-hidden="true"></div>
+    </div>
+  </header>
+
+  <div id="brand" class="layer">
+    <span class="brand-mark">SNAP<span>CALL</span></span>
+    <span class="brand-sub">CLOUD9 × JETBRAINS</span>
+  </div>
+
+  <!-- ============ ATTRACT ============ -->
+  <section id="attract" class="layer screen">
+    <div class="attract-wrap">
+      <div class="attract-main">
+        <div class="kicker"><i class="dot"></i>CLOUD9 × JETBRAINS · BOOTH MINI-GAME</div>
+        <h1 class="logo"><span class="logo-word">SNAP</span><span class="logo-word accent">CALL</span></h1>
+        <p class="tagline">SEE IT. CALL IT. CLICK IT.</p>
+        <p class="lede">Enemies flash on the map for half a second.<br />Click where they were. Distance is your score.</p>
+        <div class="press"><span class="press-pulse"></span>CLICK OR TOUCH ANYWHERE TO PLAY<span class="ko">아무 곳이나 터치</span></div>
+        <ul class="specs"><li>30 SEC</li><li>6 ROUNDS</li><li>1 CLICK</li><li>NO TUTORIAL</li></ul>
+        <div class="steps">
+          <div class="step"><span class="n">1</span><span class="t"><b>WATCH</b><i>they flash for 0.5s</i></span></div>
+          <div class="step"><span class="n">2</span><span class="t"><b>REMEMBER</b><i>then they vanish</i></span></div>
+          <div class="step"><span class="n">3</span><span class="t"><b>CLICK</b><i>where they were</i></span></div>
+        </div>
+      </div>
+      <aside class="board-panel">
+        <div class="panel-head"><h2>TOP <em>10</em></h2><span class="tag">LOCAL</span></div>
+        <ol id="attract-board" class="lb"><li class="lb-empty">NO SCORES YET — BE THE FIRST</li></ol>
+        <div class="panel-foot">Stored on this machine · no Wi-Fi needed</div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ SUMMARY ============ -->
+  <section id="summary" class="layer screen hidden">
+    <div class="sum">
+      <div class="kicker">SESSION COMPLETE</div>
+      <h2 class="sum-title">ROUND OVER</h2>
+      <div class="sum-score"><span id="sum-score">0</span><small>PTS</small></div>
+      <div class="sum-grade" id="sum-grade">WARMING UP</div>
+      <div class="sum-record" id="sum-record"></div>
+      <div class="sum-chips" id="sum-chips"></div>
+      <div class="sum-note" id="sum-note">NEXT · INITIALS</div>
+    </div>
+  </section>
+
+  <!-- ============ INITIALS ============ -->
+  <section id="initials" class="layer screen hidden">
+    <div class="init-card">
+      <div class="kicker">LEADERBOARD</div>
+      <h2 class="init-title">ENTER 3 INITIALS</h2>
+      <p class="init-score">SCORE <b id="init-score">0</b></p>
+      <div class="slots" id="slots"><span class="slot"></span><span class="slot"></span><span class="slot"></span></div>
+      <div class="keypad" id="keypad"></div>
+      <div class="init-actions">
+        <button class="btn ghost" id="init-skip" data-ui type="button">SKIP</button>
+        <button class="btn" id="init-ok" data-ui type="button">ENTER</button>
+      </div>
+      <div class="auto" id="initials-auto">AUTO RESET IN 15s</div>
+    </div>
+  </section>
+
+  <!-- ============ LEADERBOARD RESULT ============ -->
+  <section id="board" class="layer screen hidden">
+    <div class="board-wrap">
+      <div class="board-head">
+        <div class="kicker">SNAP CALL</div>
+        <h2>LOCAL LEADERBOARD</h2>
+        <p class="board-sub" id="board-sub">Ranked on this machine. Nothing leaves the booth.</p>
+      </div>
+      <ol id="board-list" class="lb big"></ol>
+      <div class="board-actions"><button class="btn" id="again-btn" data-ui type="button">PLAY AGAIN</button></div>
+      <div class="auto" id="board-auto">AUTO RESET IN 15s</div>
+    </div>
+  </section>
+
+  <button id="mute-btn" class="chip-btn" data-ui type="button" aria-label="Toggle sound">
+    <span class="chip-icon" id="mute-icon">♪</span><span class="chip-label" id="mute-label">SOUND ON</span>
+  </button>
+  <div id="toast" class="toast hidden" role="status"></div>
+  <div id="sr-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+</div>
+
+<!-- ============ PORTRAIT PHONE: ask for landscape ============ -->
+<div id="rotate">
+  <div class="rot-mark">SNAP<span>CALL</span></div>
+  <div class="rot-icon" aria-hidden="true">
+    <svg viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#2be3c6" stroke-width="3" stroke-linecap="round">
+      <rect x="20" y="10" width="24" height="44" rx="4" />
+      <path d="M28 49h8" />
+      <path d="M8 26a24 24 0 0 1 6-9" opacity="0.5" />
+      <path d="M56 38a24 24 0 0 1-6 9" opacity="0.5" />
+    </svg>
+  </div>
+  <div class="rot-title">ROTATE TO PLAY</div>
+  <p class="rot-sub">SNAP CALL is a 16:9 booth game.<br />휴대폰을 가로로 돌려 주세요.</p>
+</div>
+
+<!-- ============ SECOND DISPLAY (?mode=board) ============ -->
+<div id="boardmode" hidden>
+  <header>
+    <div class="bm-brand">SNAP<span>CALL</span></div>
+    <div class="bm-title">LOCAL LEADERBOARD</div>
+    <div class="bm-live"><i></i>LIVE · THIS MACHINE</div>
+  </header>
+  <ol id="bm-list" class="bm-list"></ol>
+  <footer>30-SECOND BOOTH MINI-GAME · CLOUD9 × JETBRAINS · NO WI-FI NEEDED</footer>
+</div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

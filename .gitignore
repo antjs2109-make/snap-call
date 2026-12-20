@@ -1,0 +1,14 @@
+# Python / test caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Local tooling (not part of the submission)
+.idea/workspace.xml
+.idea/tasks.xml
+.vscode/
+node_modules/
