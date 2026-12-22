@@ -2,7 +2,7 @@
 
 **Entry for:** Best AI-Powered Workflow Story ($1,000) — Cloud9 × JetBrains: Sky's The Limit Hackathon 2026
 **Project:** SNAP CALL (Category 3 — Event Mini Game)
-**Version covered by this write-up:** 1.1.0, verified 2026-12-21 (KST)
+**Version covered by this write-up:** 1.1.0, verified 2026-12-21, re-verified 2026-12-23 (KST)
 
 > **Scope of this document**
 > This is a factual account of the AI workflow that produced the shipped game and its verification,
@@ -93,19 +93,26 @@ the lowest-friction way for a judge or booth volunteer to open the game.
 
 ## 5. JetBrains tool session — status and what to add
 
-**Status on 2026-12-21:** the build above happened in a headless sandbox outside JetBrains IDEs.
+**Status on 2026-12-23:** the build above happened in a headless sandbox outside JetBrains IDEs.
 No JetBrains tool has been used on SNAP CALL yet, and this document does not claim otherwise.
-The hackathon requires at least one JetBrains tool (IDE, Air or Junie) to have been genuinely used.
+The hackathon requires at least one JetBrains tool (IDE, Air or Junie) to have been genuinely used,
+and Stage 1 is a pass/fail check on that. The JetBrains licences come from the hackathon itself:
+register on Devpost and 1 All Products Pack + 1 AI Ultimate code are emailed within 5 business days
+(while supplies last).
 
 The project was structured to make that session quick and real:
 
-1. **WebStorm** — open the folder, add run configurations for `tests/run_all.py` / `node --test`,
-   use the debugger on the round state machine (`js/main.js`), commit `.idea/`.
+1. **Rider or WebStorm** — open the folder (Rider is the organisers' recommendation for Category 3;
+   WebStorm is the natural fit for this JS project), add run configurations for `tests/run_all.py` /
+   `node --test`, use the debugger on the round state machine (`js/main.js`), commit `.idea/`.
 2. **Junie** — one reviewable change, for example adding a unit test for a new scoring rule or
    porting `js/game/scoring.js` to TypeScript and running `node --test tests/unit.test.mjs`.
    Commit `.junie/` with the prompt and the diff.
 3. **JetBrains Air** — review the agent diff, revert or accept it with a screenshot; commit `.air/`.
 4. Add 2–3 screenshots to `docs/` and replace this section with what actually happened.
+5. **Best AI-Powered Workflow Story ($1,000) checklist:**
+   - Include a **4-step IDE timeline snapshot** (Junie Multi-File Plan → failing test → refactor → PASS) with elapsed-time table.
+   - Include **3 real AI Assistant prompts + Before/After diffs** showing concurrency/edge-case bug fixes caught by tests first, plus a dedicated **15 s video chapter** so it reads as an engineering workflow story rather than plain autocomplete.
 
 A template for the Devpost **Tooling explanation** field is in `docs/SUBMISSION.md` §7.
 

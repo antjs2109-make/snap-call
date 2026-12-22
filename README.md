@@ -10,8 +10,9 @@ python3 tests/run_all.py             # 2) verify all: static audit + 60 unit tes
 
 Enemies flash on a tactical map for half a second and vanish. Click where they were. Your score is how close you got.
 
-> **Status (v1.1.0, 2026-12-21):** playable end-to-end with zero dependencies, zero build and zero network calls.
+> **Status (v1.1.0, 2026-12-21; re-verified 2026-12-23):** playable end-to-end with zero dependencies, zero build and zero network calls.
 > Verified in a real headless Chromium: **60/60 unit tests · 93/93 E2E checks · 19/19 static checks PASS · 0 console errors · 0 external requests**.
+> Official re-check 2026-12-23: deadline 2027-01-13 04:00 KST unchanged · 5,060 participants · $25,000 pool · Category 3: *“Rider is highly recommended”* · at least one JetBrains tool (IDE / Air / Junie) must be genuinely used — **not done yet** (§8).
 > Submission pack: [`docs/SUBMISSION.md`](docs/SUBMISSION.md) · AI workflow story: [`AI_SHOWCASE.md`](AI_SHOWCASE.md) · Screenshots: `docs/shot*.png`.
 
 ---
@@ -224,7 +225,7 @@ Screenshots (1600 × 900, from the run above; seeded with 8 demo scores so the b
 - **Sound** is deliberately minimal. A recorded ambience loop would need a licensed asset — the current version needs none.
 - **Desktop build** (Tauri + Rider) is a stretch goal, not implemented.
 - **Language** is English-first with a Korean line on the attract and portrait screens; a full KO/EN toggle is not implemented.
-- **JetBrains tool evidence** (`.idea`, `.junie`, `.air`) is *not* in this folder yet: the build happened outside WebStorm. This is a **submission requirement** — see `docs/SUBMISSION.md` §7 and §10 for the exact owner steps.
+- **JetBrains tool use** is a **submission requirement** (Stage 1 pass/fail): at least one JetBrains tool — a JetBrains IDE (**Rider** is the organisers' recommendation for Category 3; **WebStorm** is the natural fit for this JS project), **JetBrains Air**, or **Junie** — must actually be used, with `.idea/`, `.junie/`, `.air/` committed as encouraged evidence. Not done yet: the build happened in a headless sandbox outside JetBrains IDEs. The licences come from Devpost registration (codes by email within 5 business days). See `docs/SUBMISSION.md` §7 and §10.
 - **Public publish / Devpost submission / demo video** are not done (owner approval required). See `docs/SUBMISSION.md` §10.
 
 ---

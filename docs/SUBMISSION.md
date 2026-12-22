@@ -6,6 +6,7 @@
 **Deadline:** 2027-01-12 11:00 PT = **2027-01-13 04:00 KST**
 **Project folder:** `work/cloud9-snap-call/` (repository root once published)
 **Project version:** 1.1.0
+**Official re-check (2026-12-23):** deadline, eligibility (Korean residents eligible; age of majority) and free entry unchanged · judging 2027-01-27 ~ 2027-02-03 (PT) · winners on or around 2027-02-08 · **5,060 participants** on the Devpost page · $25,000 in cash · each category 1st prize now also includes a 1-year GRID Premium Media Package (LoL + VALORANT) · Category 3 note: *“Rider is highly recommended for game development.”* · **JetBrains tool rule:** at least one JetBrains tool (a JetBrains IDE such as IntelliJ IDEA, PyCharm, WebStorm, Rider or DataGrip · JetBrains Air · AI Coding Agent Junie) must be genuinely used; other editors may be used alongside; AI coding agents (Junie, Codex, Claude via Air) are explicitly welcomed · each eligible registrant receives 1 All Products Pack code + 1 AI Ultimate code by email within 5 business days of registering, while supplies last (student licences cannot unlock AI Ultimate) · all submission materials in English; the project is new (built December 2026, after the 2026-11-17 submission-period start)
 
 > **Status at a glance**
 > The game, the test suite and this pack are complete and verified locally. Two
@@ -46,7 +47,7 @@
 
 ### Built with (paste into Devpost)
 
-`html5-canvas`, `javascript`, `es-modules`, `web-audio-api`, `localstorage`, `css-container-queries`, `playwright`, `node-test` *(add the JetBrains tools actually used before submitting — see §9)*
+`html5-canvas`, `javascript`, `es-modules`, `web-audio-api`, `localstorage`, `css-container-queries`, `playwright`, `node-test` *(add the JetBrains tools actually used before submitting — see §7)*
 
 ---
 
@@ -161,7 +162,7 @@ node --test tests/unit.test.mjs          # pure logic (Node 18+)
 python3 tests/playloop_test.py           # real browser (Playwright + Chromium)
 ```
 
-**Measured results (2026-12-21, KST)**
+**Measured results (2026-12-21, KST; re-run 2026-12-23, KST — identical: 19/19 static · 60/60 unit · 93/93 E2E)**
 
 | Suite | Result |
 | --- | --- |
@@ -205,16 +206,24 @@ python3 tests/playloop_test.py           # real browser (Playwright + Chromium)
 
 ## 7. Tooling explanation — **owner action required**
 
-> **Honest status (2026-12-21):** SNAP CALL was built and verified in a headless sandbox outside JetBrains
+> **Honest status (2026-12-23):** SNAP CALL was built and verified in a headless sandbox outside JetBrains
 > IDEs. **No JetBrains tool has been used yet.** The hackathon rules require at least one JetBrains tool
-> (IDE, Air or Junie) to have been genuinely used, and the Tooling Explanation field is read at Stage 1.
-> Do not submit this section, or the bonus link, until the session in §9 has actually happened.
+> (JetBrains IDE, Air or Junie) to have been genuinely used — Stage 1 is a pass/fail check on this, and the
+> Technological Implementation criterion asks *how thoroughly and skillfully* JetBrains tools were used.
+> Do not submit this section, or the bonus link, until the session below has actually happened.
+
+**Getting the tools (2026-12-23 rule check):** the JetBrains codes are not sold separately — join the
+hackathon on Devpost first; 1 All Products Pack code and 1 AI Ultimate code are emailed within
+**5 business days** of registering, while supplies last (student licences cannot unlock AI Ultimate;
+AI Ultimate needs an IDE licence, All Products Pack, trial or EAP to activate). Register by about
+2027-01-05 to leave time for the codes to arrive and the session to happen before the deadline.
 
 What that session needs to produce (all of it is straightforward because the project is plain files):
 
-1. Open `work/cloud9-snap-call/` in **WebStorm** (or another JetBrains IDE) from the JetBrains
-   license received after Devpost registration. Commit `.idea/` (run configurations for the Python
-   test files and `node --test`).
+1. Open `work/cloud9-snap-call/` in **Rider** (the organisers' recommendation for Category 3; it
+   edits HTML/JS and runs Node/Python tests fine) or **WebStorm** (the natural fit for this JS
+   project) or another JetBrains IDE, using the licence from Devpost registration. Commit `.idea/`
+   (run configurations for the Python test files and `node --test`).
 2. Use **Junie** for one real, reviewable change — good candidates: add a unit test for a new scoring
    rule, or port `js/game/scoring.js` to TypeScript and run the unit tests. Commit `.junie/` and
    record the prompt and the diff.
@@ -222,9 +231,9 @@ What that session needs to produce (all of it is straightforward because the pro
    an agent change. Keep a screenshot of the review.
 4. Fill the paragraph below with **only what actually happened** and replace this whole section with it:
 
-> *Tooling explanation (template — replace, do not submit as-is):* “WebStorm was the primary IDE for
-> editing and debugging the game and for running the test suites; Junie was used for <exact task> and
-> its diff was reviewed in <Air / IDE> before merging; the `.idea`, `.junie` and `.air` folders are
+> *Tooling explanation (template — replace, do not submit as-is):* “<Rider or WebStorm> was the primary
+> IDE for editing and debugging the game and for running the test suites; Junie was used for <exact task>
+> and its diff was reviewed in <Air / IDE> before merging; the `.idea`, `.junie` and `.air` folders are
 > committed as evidence.”
 
 ---
@@ -243,7 +252,7 @@ Record 1600 × 900 or 1920 × 1080; keep the real score visible; do not cut the 
 | 1:15–1:30 | Summary | Score, grade, `LOCAL BEST 8,120`, chips, `BASE × 1.2 COMBO = TOTAL` | “Every round is broken out, so the next player knows exactly what to beat.” |
 | 1:30–1:50 | Initials → Leaderboard | Enter initials with the keypad, show `NEW` row; press `PLAY AGAIN` to restart immediately | “Three seconds later, the next player. The leaderboard lives on this machine — no Wi-Fi.” |
 | 1:50–2:15 | Design rationale | Cut to `js/config.js` difficulty table and the 40/80/140 px rings (shot3) | “Round one is winnable, round six is a clutch; 40 px is the same distance on a laptop and a 55-inch display.” |
-| 2:15–2:40 | JetBrains usage | Show the real WebStorm / Junie / Air session from §9 | “…built in WebStorm with Junie…, reviewed in Air…” *(only what actually happened)* |
+| 2:15–2:40 | JetBrains usage | Show the real IDE / Junie / Air session from §7 | “…built in <Rider or WebStorm> with Junie…, reviewed in Air…” *(only what actually happened)* |
 | 2:40–3:00 | URL + QR | Attract screen with URL / QR | “Play it here.” |
 
 Recording checklist: public on YouTube · under 3 minutes · no personal data on screen (fresh
@@ -282,9 +291,11 @@ Recording checklist: public on YouTube · under 3 minutes · no personal data on
 
 **Owner actions remaining (not done — cannot be done by the assistant)**
 
-- [ ] **JetBrains tool session** — WebStorm (or another JetBrains IDE), Junie and JetBrains Air
-      actually used on this project; commit `.idea/`, `.junie/`, `.air/`; take 2–3 screenshots;
-      rewrite §7 with only what happened.
+- [ ] **Devpost registration (do this first)** — join the hackathon on Devpost; the All Products Pack
+      and AI Ultimate codes arrive by email within 5 business days, while supplies last.
+- [ ] **JetBrains tool session** — Rider (recommended for Category 3) or WebStorm (or another JetBrains
+      IDE), Junie and JetBrains Air actually used on this project; commit `.idea/`, `.junie/`, `.air/`;
+      take 2–3 screenshots; rewrite §7 with only what happened.
 - [ ] **GitHub public repository** — push this folder, confirm the repository root shows `LICENSE`
       and the About section links it.
 - [ ] **Working access link** — enable GitHub Pages (or any static host) and play once while
