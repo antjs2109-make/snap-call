@@ -6,7 +6,7 @@
 **Deadline:** 2027-01-12 11:00 PT = **2027-01-13 04:00 KST**
 **Project folder:** `work/cloud9-snap-call/` (repository root once published)
 **Project version:** 1.1.0
-**Official re-check (2026-12-23):** deadline, eligibility (Korean residents eligible; age of majority) and free entry unchanged · judging 2027-01-27 ~ 2027-02-03 (PT) · winners on or around 2027-02-08 · **5,060 participants** on the Devpost page · $25,000 in cash · each category 1st prize now also includes a 1-year GRID Premium Media Package (LoL + VALORANT) · Category 3 note: *“Rider is highly recommended for game development.”* · **JetBrains tool rule:** at least one JetBrains tool (a JetBrains IDE such as IntelliJ IDEA, PyCharm, WebStorm, Rider or DataGrip · JetBrains Air · AI Coding Agent Junie) must be genuinely used; other editors may be used alongside; AI coding agents (Junie, Codex, Claude via Air) are explicitly welcomed · each eligible registrant receives 1 All Products Pack code + 1 AI Ultimate code by email within 5 business days of registering, while supplies last (student licences cannot unlock AI Ultimate) · all submission materials in English; the project is new (built December 2026, after the 2026-11-17 submission-period start)
+**Official re-check (2026-12-23 23:52 KST):** deadline, eligibility (Korean residents eligible; age of majority) and free entry unchanged · judging 2027-01-27 ~ 2027-02-03 (PT) · winners on or around 2027-02-08 · **5,357 participants** on the Devpost page · $25,000 in cash · each category 1st prize now also includes a 1-year GRID Premium Media Package (LoL + VALORANT) · Category 3 note: *“Rider is highly recommended for game development.”* · **JetBrains tool rule:** at least one JetBrains tool (a JetBrains IDE such as IntelliJ IDEA, PyCharm, WebStorm, Rider or DataGrip · JetBrains Air · AI Coding Agent Junie) must be genuinely used; other editors may be used alongside; AI coding agents (Junie, Codex, Claude via Air) are explicitly welcomed · each eligible registrant receives 1 All Products Pack code + 1 AI Ultimate code by email within 5 business days of registering, while supplies last (student licences cannot unlock AI Ultimate) · all submission materials in English; the project is new (built December 2026, after the 2026-11-17 submission-period start)
 
 > **Status at a glance**
 > The game, the test suite and this pack are complete and verified locally. Two
@@ -68,7 +68,7 @@
 ## 3. Feature list (v1.1.0)
 
 - **30-second, 6-round loop** — READY (0.9 s) → WATCH (0.5–0.8 s) → NOW (2.0–2.5 s) → feedback (1.0 s).
-- **Continuous distance scoring** — ≤40 px PERFECT 1,000 · ≤80 GREAT 700 · ≤140 GOOD 400 · else OFF TARGET 100 · timeout 0; speed bonus `(window − reaction) × 0.08` capped +200; three GREAT+ rounds in a row multiply the session total ×1.2 (max 8,640).
+- **Continuous distance scoring** — ≤40 px PERFECT 1,000 · ≤80 GREAT 700 · ≤140 GOOD 400 · else OFF TARGET 100 · timeout 0; speed bonus `(window − reaction) × 0.08` capped +200 (so the ceiling is 1,200 / 1,200 / 1,176 / 1,176 / 1,160 / 1,160 across the six windows); three GREAT+ rounds in a row multiply the session total ×1.2 (max 7,072 × 1.2 = 8,486).
 - **Tier on the rounded number you see** — 39.6 px shows as 40 px and is PERFECT; the displayed value is always the value that decided the tier.
 - **Live combo HUD** — `STREAK n/3` then `COMBO ×1.2 ACTIVE`, so the ×1.2 at the summary is never a surprise; the summary shows `BASE × 1.2 COMBO = TOTAL`.
 - **Local-best banner** — the summary shows `LOCAL BEST 8,120` or `NEW LOCAL BEST`, and the board sub-line adds `NEW LOCAL BEST` when the run beat every score on the machine.
@@ -242,6 +242,8 @@ What that session needs to produce (all of it is straightforward because the pro
 
 Use `http://localhost:8080/?seed=20270113` so the six rounds are identical on every take.
 Record 1600 × 900 or 1920 × 1080; keep the real score visible; do not cut the scoring moment.
+The Official Rules say the video *“should be less than three (3) minutes”*, so the timings below
+finish at **2:52** — leave the last seconds as headroom.
 
 | Time | Screen | On-screen action | Narration (English) |
 | --- | --- | --- | --- |
@@ -249,11 +251,11 @@ Record 1600 × 900 or 1920 × 1080; keep the real score visible; do not cut the 
 | 0:12–0:25 | Attract | Ghost cursor plays the demo; point at “WATCH · REMEMBER · CLICK” and the local top 10 | “No tutorial. The screen teaches the rule while people wait.” |
 | 0:25–0:30 | Attract → first click | Click anywhere — round 1 starts, the click is not consumed | “One click starts it. One click plays it.” |
 | 0:30–1:15 | Full round 1 session (real time) | Play all six rounds; let round 3 show the live `COMBO ×1.2 ACTIVE`; show `?mode=board` updating beside it | “Six flashes. Click where they were. Distance is the score — and accuracy is continuous, not pass or fail.” |
-| 1:15–1:30 | Summary | Score, grade, `LOCAL BEST 8,120`, chips, `BASE × 1.2 COMBO = TOTAL` | “Every round is broken out, so the next player knows exactly what to beat.” |
-| 1:30–1:50 | Initials → Leaderboard | Enter initials with the keypad, show `NEW` row; press `PLAY AGAIN` to restart immediately | “Three seconds later, the next player. The leaderboard lives on this machine — no Wi-Fi.” |
+| 1:15–1:30 | Summary | Score, grade, `LOCAL BEST 8,120` (with the demo board seeded), chips, `BASE × 1.2 COMBO = TOTAL` | “Every round is broken out, so the next player knows exactly what to beat.” |
+| 1:30–1:50 | Initials → Leaderboard | Enter initials with the keypad, show `NEW` row; press `PLAY AGAIN` to restart immediately | “Three seconds on the score screen, three letters, and the next player. The leaderboard lives on this machine — no Wi-Fi.” |
 | 1:50–2:15 | Design rationale | Cut to `js/config.js` difficulty table and the 40/80/140 px rings (shot3) | “Round one is winnable, round six is a clutch; 40 px is the same distance on a laptop and a 55-inch display.” |
 | 2:15–2:40 | JetBrains usage | Show the real IDE / Junie / Air session from §7 | “…built in <Rider or WebStorm> with Junie…, reviewed in Air…” *(only what actually happened)* |
-| 2:40–3:00 | URL + QR | Attract screen with URL / QR | “Play it here.” |
+| 2:40–2:52 | URL + QR | Attract screen with URL / QR | “Play it here.” |
 
 Recording checklist: public on YouTube · under 3 minutes · no personal data on screen (fresh
 `localStorage` shows “NO SCORES YET”, or use demo initials KIM/LEE/PRK) · sound on (or captions).

@@ -181,16 +181,22 @@ test("streakState: empty / non-array is safe", () => {
 });
 
 // ---------------------------------------------------------- finalizeSession
-test("finalizeSession: perfect session hits the documented 8,640 ceiling", () => {
-  const perfect = Array.from({ length: 6 }, () => result({ points: 1200 }));
+test("finalizeSession: six PERFECT rounds with the fastest legal click hit the real 8,486 ceiling", () => {
+  // A round's speed bonus is capped by its own call window: 2500 ms → 200 (the
+  // cap), 2200 ms → 176, 2000 ms → 160. The old documented 8,640 assumed a
+  // +200 bonus in every round, which rounds 3–6 can never reach.
+  const perfect = CONFIG.ROUNDS.map((r) => scoreRound({ distancePx: 0, reactionMs: 0, aimMs: r.aimMs }));
+  assert.deepEqual(perfect.map((r) => r.bonus), [200, 200, 176, 176, 160, 160]);
+  assert.deepEqual(perfect.map((r) => r.points), [1200, 1200, 1176, 1176, 1160, 1160]);
   const t = finalizeSession(perfect);
-  assert.equal(t.base, 7200);
-  assert.equal(t.total, 8640);
+  assert.equal(t.base, 7072);
+  assert.equal(t.total, 8486);
   assert.equal(t.combo, true);
-  assert.equal(t.comboBonus, 1440);
+  assert.equal(t.comboBonus, 1414);
   assert.equal(t.multiplier, 1.2);
   assert.equal(t.played, 6);
   assert.equal(t.perfects, 6);
+  assert.equal(gradeFor(t.total), "SNAP MASTER");
 });
 
 test("finalizeSession: two in a row is not a combo", () => {
@@ -235,7 +241,7 @@ test("finalizeSession: non-array/non-object input is safe", () => {
 
 // -------------------------------------------------------------------- grades
 test("gradeFor: every grade threshold", () => {
-  assert.equal(gradeFor(8640), "SNAP MASTER");
+  assert.equal(gradeFor(8486), "SNAP MASTER");
   assert.equal(gradeFor(7000), "SNAP MASTER");
   assert.equal(gradeFor(6999), "CLUTCH CALL");
   assert.equal(gradeFor(5500), "CLUTCH CALL");

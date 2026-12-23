@@ -12,7 +12,7 @@ Enemies flash on a tactical map for half a second and vanish. Click where they w
 
 > **Status (v1.1.0, 2026-12-21; re-verified 2026-12-23):** playable end-to-end with zero dependencies, zero build and zero network calls.
 > Verified in a real headless Chromium: **60/60 unit tests · 93/93 E2E checks · 19/19 static checks PASS · 0 console errors · 0 external requests**.
-> Official re-check 2026-12-23: deadline 2027-01-13 04:00 KST unchanged · 5,060 participants · $25,000 pool · Category 3: *“Rider is highly recommended”* · at least one JetBrains tool (IDE / Air / Junie) must be genuinely used — **not done yet** (§8).
+> Official re-check 2026-12-23 23:52 KST: deadline 2027-01-13 04:00 KST unchanged · 5,357 participants · $25,000 pool · Category 3: *“Rider is highly recommended”* · at least one JetBrains tool (IDE / Air / Junie) must be genuinely used — **not done yet** (§8).
 > Submission pack: [`docs/SUBMISSION.md`](docs/SUBMISSION.md) · AI workflow story: [`AI_SHOWCASE.md`](AI_SHOWCASE.md) · Screenshots: `docs/shot*.png`.
 
 ---
@@ -80,9 +80,9 @@ A round shows **1–4 enemy silhouettes** inside one site (A, B, C or MID). They
 The tier is decided by the **rounded** distance the screen shows (39.6 px displays as 40 px and is PERFECT).
 
 Plus a **speed bonus**: `(call window − reaction time) × 0.08`, capped at **+200**.
-Plus a **combo**: three rounds in a row at GREAT or better multiplies the session total × **1.2**. The HUD shows `STREAK 1/3 → 2/3 → COMBO ×1.2 ACTIVE` live, and the summary line spells out `BASE 5,827 × 1.2 COMBO = 6,992`.
+Plus a **combo**: three rounds in a row at GREAT or better multiplies the session total × **1.2**. The HUD shows `STREAK 1/3 → 2/3 → COMBO ×1.2 ACTIVE` live, and the summary line spells out the combo math (`BASE <sum> × 1.2 COMBO = <total>`).
 
-Maximum session = 8,640. Grades: `SNAP MASTER` 7,000 · `CLUTCH CALL` 5,500 · `SHARP CALL` 4,000 · `STEADY HAND` 2,500 · `WARMING UP`.
+Maximum session = **8,486** — six PERFECT rounds with the fastest legal click give 1,200 + 1,200 (2.5 s window, +200 bonus cap) + 1,176 + 1,176 (2.2 s window, +176) + 1,160 + 1,160 (2.0 s window, +160) = 7,072 base × 1.2 combo = 8,486.4 → 8,486. Grades: `SNAP MASTER` 7,000 · `CLUTCH CALL` 5,500 · `SHARP CALL` 4,000 · `STEADY HAND` 2,500 · `WARMING UP`.
 
 ### Difficulty curve inside one run
 
@@ -209,8 +209,8 @@ Screenshots (1600 × 900, from the run above; seeded with 8 demo scores so the b
 | File | Screen |
 | --- | --- |
 | `docs/shot1_attract.png` | Attract mode with the local top 10 |
-| `docs/shot2_play.png` | Mid-flash, three enemies in site B, live combo HUD |
-| `docs/shot3_result.png` | Score screen (6,992 · CLUTCH CALL · LOCAL BEST 8,120 · combo math) |
+| `docs/shot2_play.png` | Mid-flash (round 4, three enemies), live combo HUD |
+| `docs/shot3_result.png` | Score screen: total, grade, `LOCAL BEST 8,120`, per-round chips, `BASE × 1.2 COMBO = TOTAL` |
 | `docs/shot4_board.png` | Leaderboard with the new entry highlighted |
 | `docs/shot5_initials.png` | Initials keypad |
 | `docs/shot6_board_mode.png` | Second display (`?mode=board`) |
