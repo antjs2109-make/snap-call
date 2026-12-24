@@ -152,7 +152,7 @@ Open the live link and click once. Click once anywhere to start: six flashes, on
 
 ---
 
-## Pre-submission gate — verified 2026-12-25 00:24–00:30 KST
+## Pre-submission gate — verified 2026-12-25 00:21–00:33 KST
 
 | Gate | Result |
 | --- | --- |
