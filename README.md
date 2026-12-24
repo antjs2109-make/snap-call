@@ -13,7 +13,7 @@ Enemies flash on a tactical map for half a second and vanish. Click where they w
 > **Status (v1.1.0, 2026-12-21; re-verified 2026-12-23):** playable end-to-end with zero dependencies, zero build and zero network calls.
 > Verified in a real headless Chromium: **60/60 unit tests · 93/93 E2E checks · 19/19 static checks PASS · 0 console errors · 0 external requests**.
 > Official re-check 2026-12-23 23:52 KST: deadline 2027-01-13 04:00 KST unchanged · 5,357 participants · $25,000 pool · Category 3: *“Rider is highly recommended”* · at least one JetBrains tool (IDE / Air / Junie) must be genuinely used — **not done yet** (§8).
-> Submission pack: [`docs/SUBMISSION.md`](docs/SUBMISSION.md) · AI workflow story: [`AI_SHOWCASE.md`](AI_SHOWCASE.md) · Screenshots: `docs/shot*.png`.
+> Submission pack: [`docs/SUBMISSION.md`](docs/SUBMISSION.md) · **final Devpost copy: [`docs/SUBMISSION_FINAL.md`](docs/SUBMISSION_FINAL.md)** · demo video script: [`docs/DEMO_VIDEO_SCRIPT.md`](docs/DEMO_VIDEO_SCRIPT.md) · architecture image: [`docs/architecture.png`](docs/architecture.png) (`docs/architecture.svg`) · AI workflow story: [`AI_SHOWCASE.md`](AI_SHOWCASE.md) · Screenshots: `docs/shot*.png`.
 
 ---
 

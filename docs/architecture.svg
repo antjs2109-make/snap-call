@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2be3c6"/></marker><radialGradient id="glow" cx="50%" cy="0%" r="80%"><stop offset="0%" stop-color="#0f3540" stop-opacity="0.55"/><stop offset="100%" stop-color="#05090d" stop-opacity="0"/></radialGradient></defs>
+<rect width="1600" height="900" fill="#05090d"/>
+<rect width="1600" height="900" fill="url(#glow)"/>
+<text x="40" y="52" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#2be3c6" text-anchor="start" letter-spacing="3">SNAP CALL  ·  v1.1.0</text>
+<text x="40" y="96" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="36" font-weight="700" fill="#e9fbfa" text-anchor="start">Architecture at a glance</text>
+<text x="1560" y="54" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="16" font-weight="600" fill="#2be3c6" text-anchor="end">Cloud9 × JetBrains — Sky's The Limit Hackathon 2026</text>
+<text x="1560" y="82" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="14" font-weight="400" fill="#8fb0ba" text-anchor="end">Category 3 · Event Mini Game  ·  zero dependencies · zero build · offline</text>
+<rect x="40" y="116" width="1520" height="66" rx="14" fill="#0c212b" stroke="#1d5860" stroke-width="1.5"/>
+<text x="62" y="144" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="700" fill="#e9fbfa" text-anchor="start">index.html  +  css/style.css  +  fonts/ (OFL)</text>
+<text x="62" y="168" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="14" font-weight="400" fill="#8fb0ba" text-anchor="start">one static page, 247.5 KB — no npm, no CDN, no build step, 0 external requests, 0 console errors</text>
+<rect x="1284" y="130" width="256" height="38" rx="19" fill="rgba(43,227,198,0.08)" stroke="rgba(43,227,198,0.5)" stroke-width="1.5"/>
+<text x="1412" y="155" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="700" fill="#2be3c6" text-anchor="middle">static files only</text>
+<rect x="40" y="200" width="1520" height="190" rx="14" fill="#0a1a22" stroke="#1d5860" stroke-width="1.5"/>
+<text x="62" y="234" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="22" font-weight="700" fill="#2be3c6" text-anchor="start">js/main.js</text>
+<text x="214" y="234" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="16" font-weight="600" fill="#e9fbfa" text-anchor="start">state machine · input · HUD · idle watchdog · ?seed · ?mode=board</text>
+<rect x="62.0" y="252" width="90.4" height="30" rx="7" fill="rgba(43,227,198,0.10)" stroke="rgba(43,227,198,0.45)" stroke-width="1.3"/>
+<text x="107.19999999999999" y="272" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="700" fill="#e9fbfa" text-anchor="middle">ATTRACT</text>
+<text x="164.39999999999998" y="272" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="15" font-weight="700" fill="#2be3c6" text-anchor="middle">→</text>
+<rect x="176.4" y="252" width="72.0" height="30" rx="7" fill="rgba(43,227,198,0.10)" stroke="rgba(43,227,198,0.45)" stroke-width="1.3"/>
+<text x="212.39999999999998" y="272" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="700" fill="#e9fbfa" text-anchor="middle">READY</text>
+<text x="260.4" y="272" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="15" font-weight="700" fill="#2be3c6" text-anchor="middle">→</text>
+<rect x="272.4" y="252" width="72.0" height="30" rx="7" fill="rgba(43,227,198,0.10)" stroke="rgba(43,227,198,0.45)" stroke-width="1.3"/>
+<text x="308.4" y="272" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="700" fill="#e9fbfa" text-anchor="middle">WATCH</text>
+<text x="356.4" y="272" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="15" font-weight="700" fill="#2be3c6" text-anchor="middle">→</text>
+<rect x="368.4" y="252" width="53.6" height="30" rx="7" fill="rgba(43,227,198,0.10)" stroke="rgba(43,227,198,0.45)" stroke-width="1.3"/>
+<text x="395.2" y="272" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="700" fill="#e9fbfa" text-anchor="middle">NOW</text>
+<text x="434.0" y="272" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="15" font-weight="700" fill="#2be3c6" text-anchor="middle">→</text>
+<rect x="446.0" y="252" width="99.6" height="30" rx="7" fill="rgba(43,227,198,0.10)" stroke="rgba(43,227,198,0.45)" stroke-width="1.3"/>
+<text x="495.8" y="272" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="700" fill="#e9fbfa" text-anchor="middle">FEEDBACK</text>
+<text x="557.6" y="272" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="15" font-weight="700" fill="#2be3c6" text-anchor="middle">→</text>
+<rect x="569.6" y="252" width="90.4" height="30" rx="7" fill="rgba(43,227,198,0.10)" stroke="rgba(43,227,198,0.45)" stroke-width="1.3"/>
+<text x="614.8000000000001" y="272" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="700" fill="#e9fbfa" text-anchor="middle">SUMMARY</text>
+<text x="672.0" y="272" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="15" font-weight="700" fill="#2be3c6" text-anchor="middle">→</text>
+<rect x="684.0" y="252" width="99.6" height="30" rx="7" fill="rgba(43,227,198,0.10)" stroke="rgba(43,227,198,0.45)" stroke-width="1.3"/>
+<text x="733.8" y="272" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="700" fill="#e9fbfa" text-anchor="middle">INITIALS</text>
+<text x="795.6" y="272" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="15" font-weight="700" fill="#2be3c6" text-anchor="middle">→</text>
+<rect x="807.6" y="252" width="72.0" height="30" rx="7" fill="rgba(43,227,198,0.10)" stroke="rgba(43,227,198,0.45)" stroke-width="1.3"/>
+<text x="843.6" y="272" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="700" fill="#e9fbfa" text-anchor="middle">BOARD</text>
+<text x="887.6" y="272" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#8fb0ba" text-anchor="start">→ ATTRACT  (15 s idle reset on every screen)</text>
+<text x="62" y="314" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="400" fill="#e9fbfa" text-anchor="start">•  Timing is read from performance.now() in one render loop — no setTimeout chains; a dropped frame cannot strand a kiosk.</text>
+<text x="62" y="338" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="400" fill="#e9fbfa" text-anchor="start">•  One click starts and plays (the first click is never a shot) · early click = non-consuming “TOO EARLY” nudge · mouse + touch + keyboard.</text>
+<text x="62" y="362" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="400" fill="#e9fbfa" text-anchor="start">•  ?seed=20270113 → mulberry32 replays the exact same six rounds · ?mode=board → boots the second-display leaderboard.</text>
+<line x1="230" y1="392" x2="230" y2="408" stroke="#12a08e" stroke-width="1.8" marker-end="url(#ah)"/>
+<line x1="560" y1="392" x2="560" y2="408" stroke="#12a08e" stroke-width="1.8" marker-end="url(#ah)"/>
+<line x1="838" y1="392" x2="838" y2="408" stroke="#12a08e" stroke-width="1.8" marker-end="url(#ah)"/>
+<line x1="1107" y1="392" x2="1107" y2="408" stroke="#12a08e" stroke-width="1.8" marker-end="url(#ah)"/>
+<line x1="1418" y1="392" x2="1418" y2="408" stroke="#12a08e" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="40" y="410" width="340" height="248" rx="14" fill="#0a1a22" stroke="#1d5860" stroke-width="1.5"/>
+<text x="60" y="444" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="700" fill="#2be3c6" text-anchor="start">js/game/</text>
+<line x1="60" y1="456" x2="360" y2="456" stroke="#15424a" stroke-width="1.2"/>
+<text x="60" y="480" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.2" font-weight="700" fill="#e9fbfa" text-anchor="start">scoring.js — pure rules</text>
+<text x="60" y="499.4" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.2" font-weight="400" fill="#8fb0ba" text-anchor="start">distance → 40 / 80 / 140 px tiers</text>
+<text x="60" y="518.8" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.2" font-weight="400" fill="#8fb0ba" text-anchor="start">PERFECT · GREAT · GOOD · OFF</text>
+<text x="60" y="538.1999999999999" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.2" font-weight="400" fill="#8fb0ba" text-anchor="start">speed bonus ≤ +200</text>
+<text x="60" y="557.5999999999999" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.2" font-weight="400" fill="#8fb0ba" text-anchor="start">3 GREAT+ in a row → ×1.2 combo</text>
+<text x="60" y="576.9999999999999" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.2" font-weight="400" fill="#8fb0ba" text-anchor="start">perfect session maxes at 8,486</text>
+<text x="60" y="596.3999999999999" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.2" font-weight="400" fill="#8fb0ba" text-anchor="start">session.js — seeded rounds, centroid</text>
+<text x="60" y="615.7999999999998" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.2" font-weight="400" fill="#8fb0ba" text-anchor="start">rng.js — mulberry32 PRNG</text>
+<line x1="60" y1="628" x2="360" y2="628" stroke="#15424a" stroke-width="1.2"/>
+<text x="60" y="647" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="12.5" font-weight="600" fill="#ffd166" text-anchor="start">no DOM · no timer · no storage</text>
+<rect x="394" y="410" width="330" height="248" rx="14" fill="#0a1a22" stroke="#1d5860" stroke-width="1.5"/>
+<text x="414" y="444" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="700" fill="#2be3c6" text-anchor="start">js/render/</text>
+<line x1="414" y1="456" x2="704" y2="456" stroke="#15424a" stroke-width="1.2"/>
+<text x="414" y="480" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.2" font-weight="700" fill="#e9fbfa" text-anchor="start">renderer.js — Canvas 2D</text>
+<text x="414" y="499.4" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.2" font-weight="400" fill="#8fb0ba" text-anchor="start">1600 × 900 virtual space,</text>
+<text x="414" y="518.8" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.2" font-weight="400" fill="#8fb0ba" text-anchor="start">scaled once per frame</text>
+<text x="414" y="538.1999999999999" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.2" font-weight="400" fill="#8fb0ba" text-anchor="start">distance rings, ghosts,</text>
+<text x="414" y="557.5999999999999" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.2" font-weight="400" fill="#8fb0ba" text-anchor="start">hit feedback</text>
+<text x="414" y="576.9999999999999" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.2" font-weight="700" fill="#e9fbfa" text-anchor="start">map.js — abstract map</text>
+<text x="414" y="596.3999999999999" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.2" font-weight="400" fill="#8fb0ba" text-anchor="start">zones A / B / C + MID,</text>
+<text x="414" y="615.7999999999998" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.2" font-weight="400" fill="#8fb0ba" text-anchor="start">original shapes, no Riot art</text>
+<line x1="414" y1="628" x2="704" y2="628" stroke="#15424a" stroke-width="1.2"/>
+<text x="414" y="647" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="12.5" font-weight="600" fill="#ffd166" text-anchor="start">40 px means the same on any screen</text>
+<rect x="738" y="410" width="200" height="248" rx="14" fill="#0a1a22" stroke="#1d5860" stroke-width="1.5"/>
+<text x="758" y="444" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="700" fill="#2be3c6" text-anchor="start">js/audio/</text>
+<line x1="758" y1="456" x2="918" y2="456" stroke="#15424a" stroke-width="1.2"/>
+<text x="758" y="480" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.2" font-weight="700" fill="#e9fbfa" text-anchor="start">sfx.js</text>
+<text x="758" y="499.4" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.2" font-weight="400" fill="#8fb0ba" text-anchor="start">Web Audio synthesis</text>
+<text x="758" y="518.8" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.2" font-weight="400" fill="#8fb0ba" text-anchor="start">no audio files</text>
+<text x="758" y="538.1999999999999" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.2" font-weight="400" fill="#8fb0ba" text-anchor="start">final-3 s tick,</text>
+<text x="758" y="557.5999999999999" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.2" font-weight="400" fill="#8fb0ba" text-anchor="start">hit / miss / combo cues</text>
+<line x1="758" y1="628" x2="918" y2="628" stroke="#15424a" stroke-width="1.2"/>
+<text x="758" y="647" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="12.5" font-weight="600" fill="#ffd166" text-anchor="start">sound on or muted in settings</text>
+<rect x="952" y="410" width="310" height="248" rx="14" fill="#0a1a22" stroke="#1d5860" stroke-width="1.5"/>
+<text x="972" y="444" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="700" fill="#2be3c6" text-anchor="start">js/store/</text>
+<line x1="972" y1="456" x2="1242" y2="456" stroke="#15424a" stroke-width="1.2"/>
+<text x="972" y="480" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.2" font-weight="700" fill="#e9fbfa" text-anchor="start">leaderboard.js</text>
+<text x="972" y="499.4" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.2" font-weight="400" fill="#8fb0ba" text-anchor="start">top 10 in localStorage</text>
+<text x="972" y="518.8" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.2" font-weight="400" fill="#8fb0ba" text-anchor="start">sanitised on write and read</text>
+<text x="972" y="538.1999999999999" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.2" font-weight="400" fill="#8fb0ba" text-anchor="start">NEW LOCAL BEST flag</text>
+<text x="972" y="557.5999999999999" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.2" font-weight="400" fill="#8fb0ba" text-anchor="start">settings.js — mute preference</text>
+<line x1="972" y1="628" x2="1242" y2="628" stroke="#15424a" stroke-width="1.2"/>
+<text x="972" y="647" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="12.5" font-weight="600" fill="#ffd166" text-anchor="start">survives reload · no Wi-Fi needed</text>
+<rect x="1276" y="410" width="284" height="248" rx="14" fill="#0a1a22" stroke="#1d5860" stroke-width="1.5"/>
+<text x="1296" y="444" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="700" fill="#2be3c6" text-anchor="start">js/ui/</text>
+<line x1="1296" y1="456" x2="1540" y2="456" stroke="#15424a" stroke-width="1.2"/>
+<text x="1296" y="480" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.2" font-weight="700" fill="#e9fbfa" text-anchor="start">views.js</text>
+<text x="1296" y="499.4" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.2" font-weight="400" fill="#8fb0ba" text-anchor="start">score chips, initials keypad</text>
+<text x="1296" y="518.8" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.2" font-weight="400" fill="#8fb0ba" text-anchor="start">and slots, leaderboard rows</text>
+<text x="1296" y="557.5999999999999" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.2" font-weight="400" fill="#8fb0ba" text-anchor="start">DOM screens toggled by one</text>
+<text x="1296" y="576.9999999999999" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.2" font-weight="400" fill="#8fb0ba" text-anchor="start">state setter + aria-live</text>
+<line x1="1296" y1="628" x2="1540" y2="628" stroke="#15424a" stroke-width="1.2"/>
+<text x="1296" y="647" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="12.5" font-weight="600" fill="#ffd166" text-anchor="start">reduced motion · focus states</text>
+<rect x="40" y="678" width="360" height="92" rx="14" fill="#0c212b" stroke="#1d5860" stroke-width="1.5"/>
+<text x="60" y="708" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" font-weight="700" fill="#2be3c6" text-anchor="start">localStorage  (same origin)</text>
+<text x="60" y="732" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="400" fill="#8fb0ba" text-anchor="start">snapcall.* keys · top 10 + sound pref</text>
+<text x="60" y="752" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="400" fill="#8fb0ba" text-anchor="start">never leaves the machine</text>
+<line x1="408" y1="724" x2="444" y2="724" stroke="#2be3c6" stroke-width="2.0" marker-end="url(#ah)"/>
+<rect x="452" y="678" width="640" height="92" rx="14" fill="#0c212b" stroke="#1d5860" stroke-width="1.5"/>
+<text x="472" y="708" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" font-weight="700" fill="#2be3c6" text-anchor="start">?mode=board — second display</text>
+<text x="472" y="732" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="400" fill="#8fb0ba" text-anchor="start">top 10 full-screen · polls localStorage every 2 s · flashes a new top entry</text>
+<text x="472" y="752" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="400" fill="#8fb0ba" text-anchor="start">waits with “WAITING FOR THE FIRST ENTRY” on an empty board</text>
+<rect x="1108" y="678" width="452" height="92" rx="14" fill="#0c212b" stroke="#1d5860" stroke-width="1.5"/>
+<text x="1128" y="708" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" font-weight="700" fill="#2be3c6" text-anchor="start">?seed=20270113 — rehearsal mode</text>
+<text x="1128" y="732" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="400" fill="#8fb0ba" text-anchor="start">one integer seed → the same six rounds every run,</text>
+<text x="1128" y="752" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="400" fill="#8fb0ba" text-anchor="start">the same layout for the test suite and the demo video</text>
+<rect x="40" y="790" width="365" height="66" rx="12" fill="rgba(43,227,198,0.06)" stroke="rgba(43,227,198,0.38)" stroke-width="1.3"/>
+<text x="58" y="814" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700" fill="#8fb0ba" text-anchor="start" letter-spacing="1.2">static audit</text>
+<text x="58" y="841" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="22" font-weight="700" fill="#2be3c6" text-anchor="start">19 / 19</text>
+<text x="188" y="839" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="12" font-weight="400" fill="#e9fbfa" text-anchor="start">syntax · ids · imports · offline</text>
+<rect x="425" y="790" width="365" height="66" rx="12" fill="rgba(43,227,198,0.06)" stroke="rgba(43,227,198,0.38)" stroke-width="1.3"/>
+<text x="443" y="814" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700" fill="#8fb0ba" text-anchor="start" letter-spacing="1.2">unit — node --test</text>
+<text x="443" y="841" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="22" font-weight="700" fill="#2be3c6" text-anchor="start">60 / 60</text>
+<text x="573" y="839" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="12" font-weight="400" fill="#e9fbfa" text-anchor="start">scoring · tiers · combo · board</text>
+<rect x="810" y="790" width="365" height="66" rx="12" fill="rgba(43,227,198,0.06)" stroke="rgba(43,227,198,0.38)" stroke-width="1.3"/>
+<text x="828" y="814" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700" fill="#8fb0ba" text-anchor="start" letter-spacing="1.2">E2E — Playwright</text>
+<text x="828" y="841" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="22" font-weight="700" fill="#2be3c6" text-anchor="start">93 / 93</text>
+<text x="958" y="839" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="12" font-weight="400" fill="#e9fbfa" text-anchor="start">real mouse / keyboard / touch</text>
+<rect x="1195" y="790" width="365" height="66" rx="12" fill="rgba(43,227,198,0.06)" stroke="rgba(43,227,198,0.38)" stroke-width="1.3"/>
+<text x="1213" y="814" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700" fill="#8fb0ba" text-anchor="start" letter-spacing="1.2">runtime</text>
+<text x="1213" y="841" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="22" font-weight="700" fill="#2be3c6" text-anchor="start">0 errors</text>
+<text x="1343" y="839" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="12" font-weight="400" fill="#e9fbfa" text-anchor="start">0 external requests · 247.5 KB</text>
+<text x="40" y="884" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" fill="#8fb0ba" text-anchor="start">SNAP CALL v1.1.0 · docs/architecture.svg · verified 2026-12-25 (static 19/19 · unit 60/60 · E2E 93/93 · 0 console errors)</text>
+<text x="1560" y="884" font-family="'Liberation Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" fill="#8fb0ba" text-anchor="end">python3 tests/run_all.py</text>
+</svg>
