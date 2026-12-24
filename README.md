@@ -239,4 +239,7 @@ Bundled and subsetted to keep the game self-contained: **Liberation Sans**, **Li
 ## 10. Submission documents
 
 - [`docs/SUBMISSION.md`](docs/SUBMISSION.md) — Devpost copy blocks, architecture, methodology, tooling status, 3-minute demo script, checklist, security statement.
+- [`docs/SUBMISSION_FINAL.md`](docs/SUBMISSION_FINAL.md) — final, paste-ready Devpost copy for every form field (project name, pitch, text description, built with, links, methodology, tooling explanation, category, bonus) and the pre-submission gate.
+- [`docs/DEMO_VIDEO_SCRIPT.md`](docs/DEMO_VIDEO_SCRIPT.md) — 2:52 demo video script (≤ 3 min), shot list, upload metadata.
+- [`docs/architecture.svg`](docs/architecture.svg) / [`docs/architecture.png`](docs/architecture.png) — one-image architecture summary.
 - [`AI_SHOWCASE.md`](AI_SHOWCASE.md) — Best AI-Powered Workflow Story case study ($1,000 bonus entry).

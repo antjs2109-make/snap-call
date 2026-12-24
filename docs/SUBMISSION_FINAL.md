@@ -95,7 +95,7 @@ After publishing, check logged out: `/`, `/?mode=board`, `/?seed=20270113` all l
 **Final paragraph (rewrite each `⟨…⟩` with the real session, then delete unused sentences):**
 
 ```
-I built and verified SNAP CALL in ⟨Rider / WebStorm / other JetBrains IDE⟩. I opened the project in the IDE, used its run configurations to run the Node unit suite (node --test tests/unit.test.mjs) and the Playwright end-to-end suite (tests/playloop_test.py), and used it to ⟨edit / debug the exact thing⟩. ⟨Junie⟩ made ⟨one exact, reviewable change⟩; I reviewed the diff in ⟨JetBrains Air / Junie's diff view⟩ and ⟨kept / adjusted⟩ it before committing, with the result locked by ⟨the test that covers it⟩. The .idea/ folder (and .junie/ or .air/ if used) is committed as evidence, and README §"Built with JetBrains" points to it.
+I built and verified SNAP CALL in ⟨Rider / WebStorm / other JetBrains IDE⟩. I opened the project in the IDE, used its run configurations to run the Node unit suite (node --test tests/unit.test.mjs) and the Playwright end-to-end suite (tests/playloop_test.py), and used it to ⟨edit / debug the exact thing⟩. ⟨Junie⟩ made ⟨one exact, reviewable change⟩; I reviewed the diff in ⟨JetBrains Air / Junie's diff view⟩ and ⟨kept / adjusted⟩ it before committing, with the result locked by ⟨the test that covers it⟩. The .idea/ folder (and .junie/ or .air/ if used) is committed as evidence, and the repository's README names the tool(s) that were actually used.
 ```
 
 **Evidence the session must leave in the repository**
