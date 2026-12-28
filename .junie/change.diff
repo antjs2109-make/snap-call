@@ -1,0 +1,25 @@
+diff --git a/js/main.js b/js/main.js
+index 7d7cc40..4f23153 100644
+--- a/js/main.js
++++ b/js/main.js
+@@ -483,6 +483,20 @@ function onKeyDown(ev) {
+         startSession();
+       }
+       break;
++    case STATES.COUNT:
++    case STATES.SHOW:
++      if (key === " " || key === "Enter") {
++        ev.preventDefault();
++        game.earlyClicks += 1;
++        showToast("TOO EARLY — WAIT UNTIL THEY VANISH", CONFIG.EARLY_CLICK_MS);
++      }
++      break;
++    case STATES.AIM:
++      if (key === " " || key === "Enter") {
++        ev.preventDefault();
++        commitRound(game.pointer);
++      }
++      break;
+     case STATES.INITIALS:
+       if (lower === "enter") {
+         ev.preventDefault();

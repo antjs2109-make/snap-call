@@ -8,12 +8,13 @@
 **Project version:** 1.1.0
 **Official re-check (2026-12-23 23:52 KST):** deadline, eligibility (Korean residents eligible; age of majority) and free entry unchanged · judging 2027-01-27 ~ 2027-02-03 (PT) · winners on or around 2027-02-08 · **5,357 participants** on the Devpost page · $25,000 in cash · each category 1st prize now also includes a 1-year GRID Premium Media Package (LoL + VALORANT) · Category 3 note: *“Rider is highly recommended for game development.”* · **JetBrains tool rule:** at least one JetBrains tool (a JetBrains IDE such as IntelliJ IDEA, PyCharm, WebStorm, Rider or DataGrip · JetBrains Air · AI Coding Agent Junie) must be genuinely used; other editors may be used alongside; AI coding agents (Junie, Codex, Claude via Air) are explicitly welcomed · each eligible registrant receives 1 All Products Pack code + 1 AI Ultimate code by email within 5 business days of registering, while supplies last (student licences cannot unlock AI Ultimate) · all submission materials in English; the project is new (built December 2026, after the 2026-11-17 submission-period start)
 
-> **Status at a glance**
-> The game, the test suite and this pack are complete and verified locally. Two
-> things can only be done by the account owner and are **not done yet**:
-> (1) the required JetBrains tool session (WebStorm / Junie / JetBrains Air) and
-> its evidence, and (2) public publishing (GitHub push, demo video, Devpost form).
-> Every user-side step is listed in [§10 Checklist](#10-submission-checklist).
+> **Status at a glance (2026-12-28)**
+> The game, the test suite and this pack are complete and verified locally. Done 2026-12-28: the
+> JetBrains tool session — the **JetBrains AI Coding Agent Junie** (CLI 26.9.7, JetBrains AI
+> Ultimate licence, both hackathon codes redeemed; see §7 and `.junie/`) — and the public
+> publishing (GitHub push + Pages). Still owner-only: the **demo video** (public YouTube) and the
+> **Devpost form submission** by 2027-01-13 04:00 KST. Every user-side step is listed in
+> [§10 Checklist](#10-submission-checklist).
 
 ---
 
@@ -25,7 +26,7 @@
 | Tagline | See it. Call it. Click it. |
 | Category | Category 3 — Event Mini Game |
 | Session length | 30 seconds, 6 rounds, 1 click per round |
-| Tech | Vanilla HTML + ES modules + Canvas 2D + Web Audio, **zero dependencies, zero build** |
+| Tech | Vanilla HTML + ES modules + Canvas 2D + Web Audio, **zero dependencies, zero build** · JetBrains AI Coding Agent Junie (CLI 26.9.7) ran the 2026-12-28 session |
 | Runs offline | Yes — 0 external network requests; fonts bundled under OFL |
 | Storage | `localStorage` (top 10 leaderboard, sound preference) |
 | Second display | `/?mode=board` — live local leaderboard for a booth monitor |
@@ -47,7 +48,7 @@
 
 ### Built with (paste into Devpost)
 
-`html5-canvas`, `javascript`, `es-modules`, `web-audio-api`, `localstorage`, `css-container-queries`, `playwright`, `node-test` *(add the JetBrains tools actually used before submitting — see §7)*
+`html5-canvas`, `javascript`, `es-modules`, `web-audio-api`, `localstorage`, `css-container-queries`, `playwright`, `node-test`, `jetbrains-junie` *(the JetBrains tool actually used: the JetBrains AI Coding Agent Junie, CLI 26.9.7 — see §7)*
 
 ---
 
@@ -204,37 +205,29 @@ python3 tests/playloop_test.py           # real browser (Playwright + Chromium)
 
 ---
 
-## 7. Tooling explanation — **owner action required**
+## 7. Tooling explanation — **done 2026-12-28**
 
-> **Honest status (2026-12-23):** SNAP CALL was built and verified in a headless sandbox outside JetBrains
-> IDEs. **No JetBrains tool has been used yet.** The hackathon rules require at least one JetBrains tool
-> (JetBrains IDE, Air or Junie) to have been genuinely used — Stage 1 is a pass/fail check on this, and the
-> Technological Implementation criterion asks *how thoroughly and skillfully* JetBrains tools were used.
-> Do not submit this section, or the bonus link, until the session below has actually happened.
-
-**Getting the tools (2026-12-23 rule check):** the JetBrains codes are not sold separately — join the
-hackathon on Devpost first; 1 All Products Pack code and 1 AI Ultimate code are emailed within
-**5 business days** of registering, while supplies last (student licences cannot unlock AI Ultimate;
-AI Ultimate needs an IDE licence, All Products Pack, trial or EAP to activate). Register by about
-2027-01-05 to leave time for the codes to arrive and the session to happen before the deadline.
-
-What that session needs to produce (all of it is straightforward because the project is plain files):
-
-1. Open `work/cloud9-snap-call/` in **Rider** (the organisers' recommendation for Category 3; it
-   edits HTML/JS and runs Node/Python tests fine) or **WebStorm** (the natural fit for this JS
-   project) or another JetBrains IDE, using the licence from Devpost registration. Commit `.idea/`
-   (run configurations for the Python test files and `node --test`).
-2. Use **Junie** for one real, reviewable change — good candidates: add a unit test for a new scoring
-   rule, or port `js/game/scoring.js` to TypeScript and run the unit tests. Commit `.junie/` and
-   record the prompt and the diff.
-3. Use **JetBrains Air** (or Junie's diff view in the IDE) to review and, if warranted, revert part of
-   an agent change. Keep a screenshot of the review.
-4. Fill the paragraph below with **only what actually happened** and replace this whole section with it:
-
-> *Tooling explanation (template — replace, do not submit as-is):* “<Rider or WebStorm> was the primary
-> IDE for editing and debugging the game and for running the test suites; Junie was used for <exact task>
-> and its diff was reviewed in <Air / IDE> before merging; the `.idea`, `.junie` and `.air` folders are
-> committed as evidence.”
+> **Status (2026-12-28):** The JetBrains tool used on SNAP CALL is the **JetBrains AI Coding Agent
+> Junie** (Junie CLI 26.9.7, `@jetbrains/junie` 3110.7.0, Node 22). Both hackathon codes were
+> redeemed on the JetBrains account on 2026-12-28 — **All Products Pack** first (order `R36474291`),
+> then **JetBrains AI Ultimate** (order `R36474302`) because AI Ultimate needs an All Products Pack
+> licence to activate; both are active through 2027-02-28 (no payment method on the account, so
+> nothing is charged). A Junie CLI token was issued at `junie.jetbrains.com/cli` and used for one
+> headless session.
+>
+> **Session `session-261228-220237-mhei`, 2026-12-28 22:02–22:05 KST** (`junie --output-format json
+> --task "…"`): Junie audited the six-round play flow for a keyboard/screen-reader gap and fixed the
+> one it found — Space/Enter did nothing during READY/WATCH and could not make a call during NOW. Its
+> 14-line change to `onKeyDown` in `js/main.js` shows the non-consuming `TOO EARLY` nudge on
+> Space/Enter during the flash and commits the round at the pointer position during NOW, scored by
+> distance like a click. The diff was reviewed, kept as written, and committed with `.junie/`
+> (`prompt.md`, `transcript.md`, `change.diff`, `keyboard_probe.py` + output, `README.md`).
+> Verification: Junie in-session `node --test` 60/60 and static 19/19; owner re-run
+> `python3 tests/run_all.py` → static 19/19 · unit 60/60 · E2E 93/93; keyboard probe 9/9.
+>
+> **Not done:** no GUI JetBrains IDE (Rider / WebStorm) or JetBrains Air ran in this sandbox (no
+> display), so there is no `.idea/` folder and no IDE screenshot, and none is claimed. The final
+> Devpost wording is `docs/SUBMISSION_FINAL.md` Field 6 and `AI_SHOWCASE.md` §5.
 
 ---
 
@@ -293,19 +286,13 @@ Recording checklist: public on YouTube · under 3 minutes · no personal data on
 
 **Owner actions remaining (not done — cannot be done by the assistant)**
 
-- [ ] **Devpost registration (do this first)** — join the hackathon on Devpost; the All Products Pack
-      and AI Ultimate codes arrive by email within 5 business days, while supplies last.
-- [ ] **JetBrains tool session** — Rider (recommended for Category 3) or WebStorm (or another JetBrains
-      IDE), Junie and JetBrains Air actually used on this project; commit `.idea/`, `.junie/`, `.air/`;
-      take 2–3 screenshots; rewrite §7 with only what happened.
-- [ ] **GitHub public repository** — push this folder, confirm the repository root shows `LICENSE`
-      and the About section links it.
-- [ ] **Working access link** — enable GitHub Pages (or any static host) and play once while
-      logged out; test `/?mode=board` on a second screen.
+- [x] **Devpost registration** — joined 2026-12-24; the All Products Pack and AI Ultimate codes arrived 2026-12-25 and were redeemed 2026-12-28.
+- [x] **JetBrains tool session** — the JetBrains AI Coding Agent Junie (CLI 26.9.7, JetBrains AI Ultimate licence) ran headless on 2026-12-28; one change in `js/main.js`, evidence in `.junie/`, §7 rewritten with only what happened. No GUI JetBrains IDE ran (no `.idea/`, no IDE screenshots) and none is claimed.
+- [x] **GitHub public repository** — pushed 2026-12-28 → https://github.com/antjs2109-make/snap-call (MIT in About).
+- [x] **Working access link** — GitHub Pages 2026-12-28 → https://antjs2109-make.github.io/snap-call/ (logged-out check: 200, 0 console errors, 0 external requests).
 - [ ] **Demo video** — record with §8 script (< 3 min), upload public YouTube, check playback logged out.
-- [ ] **Devpost form** — register/enter the hackathon, select Category 3, paste §1 text, §6
-      methodology, final §7 tooling explanation, demo video URL, working link, repository link.
-- [ ] **Bonus entry** — paste the public `AI_SHOWCASE.md` URL (after its JetBrains evidence section is updated).
+- [ ] **Devpost form** — select Category 3, paste `docs/SUBMISSION_FINAL.md` Fields 1–10, demo video URL, working link, repository link.
+- [ ] **Bonus entry** — paste the public `AI_SHOWCASE.md` URL (its §5 now carries the 2026-12-28 Junie session).
 - [ ] **Submit by 2027-01-13 04:00 KST** (2027-01-12 11:00 PT) and keep a confirmation screenshot.
 
 ---

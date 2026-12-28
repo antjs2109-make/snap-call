@@ -2,14 +2,17 @@
 
 **Entry for:** Best AI-Powered Workflow Story ($1,000) — Cloud9 × JetBrains: Sky's The Limit Hackathon 2026
 **Project:** SNAP CALL (Category 3 — Event Mini Game)
-**Version covered by this write-up:** 1.1.0, verified 2026-12-21, re-verified 2026-12-23 (KST)
+**Version covered by this write-up:** 1.1.0, verified 2026-12-21, re-verified 2026-12-23; JetBrains Junie
+session added 2026-12-28 (KST)
 
 > **Scope of this document**
 > This is a factual account of the AI workflow that produced the shipped game and its verification,
-> with the exact tests and files that back every claim. It also states plainly where the required
-> **JetBrains tool session (WebStorm / Junie / JetBrains Air)** stands: that session has **not
-> happened yet** and must be completed, with evidence committed, before this link is submitted to
-> Devpost. See [§5](#5-jetbrains-tool-session--status-and-what-to-add).
+> with the exact tests and files that back every claim. It also states plainly what happened in the
+> required **JetBrains tool session**: the JetBrains AI Coding Agent **Junie** (CLI 26.9.7) ran
+> headless on the repository on 2026-12-28 under the hackathon’s JetBrains AI Ultimate licence, made
+> one reviewed change to `js/main.js`, and left its prompt, transcript, diff and probe in `.junie/`.
+> No GUI JetBrains IDE ran, and nothing here claims one. See
+> [§5](#5-jetbrains-tool-session--what-actually-happened-2026-12-28).
 
 ---
 
@@ -91,30 +94,56 @@ the lowest-friction way for a judge or booth volunteer to open the game.
 
 ---
 
-## 5. JetBrains tool session — status and what to add
+## 5. JetBrains tool session — what actually happened (2026-12-28)
 
-**Status on 2026-12-23:** the build above happened in a headless sandbox outside JetBrains IDEs.
-No JetBrains tool has been used on SNAP CALL yet, and this document does not claim otherwise.
-The hackathon requires at least one JetBrains tool (IDE, Air or Junie) to have been genuinely used,
-and Stage 1 is a pass/fail check on that. The JetBrains licences come from the hackathon itself:
-register on Devpost and 1 All Products Pack + 1 AI Ultimate code are emailed within 5 business days
-(while supplies last).
+**Status: done.** On 2026-12-28 the two JetBrains hackathon codes were redeemed on the JetBrains
+account — **All Products Pack** first (order `R36474291`), then **JetBrains AI Ultimate** (order
+`R36474302`), because the e-mail states AI Ultimate needs an IDE / All Products Pack / trial / EAP
+licence to activate. Both subscriptions are active through **2027-02-28**; no payment method is on
+the account, so nothing is charged and they simply end unless renewed by hand. From AI Ultimate a
+Junie CLI token was issued at `junie.jetbrains.com/cli` and used for one headless session (the token
+itself is not stored in the repository or any document).
 
-The project was structured to make that session quick and real:
+| Item | Value |
+| --- | --- |
+| Tool | JetBrains **AI Coding Agent Junie** — Junie CLI 26.9.7 (build 3110.7, `@jetbrains/junie` 3110.7.0 on Node 22) |
+| Mode | non-interactive headless: `junie --output-format json --task "…"` (this sandbox has no display, so no JetBrains IDE window ran — the accepted JetBrains tool used is Junie itself) |
+| Licence | JetBrains AI Ultimate + All Products Pack (hackathon codes, 2026-12-28 → 2027-02-28) |
+| Session | `session-261228-220237-mhei`, 2026-12-28 22:02:38 → 22:05:21 KST |
+| Models / cost | gemini-3.7-flash (22 calls) · gpt-4.1-mini (30) · gpt-5.4-nano (12) · gpt-4.1 (1) — usage cost ≈ $0.116 |
+| Evidence | `.junie/prompt.md`, `.junie/transcript.md`, `.junie/change.diff`, `.junie/keyboard_probe.py` + `keyboard_probe_output.txt`, `.junie/README.md` |
 
-1. **Rider or WebStorm** — open the folder (Rider is the organisers' recommendation for Category 3;
-   WebStorm is the natural fit for this JS project), add run configurations for `tests/run_all.py` /
-   `node --test`, use the debugger on the round state machine (`js/main.js`), commit `.idea/`.
-2. **Junie** — one reviewable change, for example adding a unit test for a new scoring rule or
-   porting `js/game/scoring.js` to TypeScript and running `node --test tests/unit.test.mjs`.
-   Commit `.junie/` with the prompt and the diff.
-3. **JetBrains Air** — review the agent diff, revert or accept it with a screenshot; commit `.air/`.
-4. Add 2–3 screenshots to `docs/` and replace this section with what actually happened.
-5. **Best AI-Powered Workflow Story ($1,000) checklist:**
-   - Include a **4-step IDE timeline snapshot** (Junie Multi-File Plan → failing test → refactor → PASS) with elapsed-time table.
-   - Include **3 real AI Assistant prompts + Before/After diffs** showing concurrency/edge-case bug fixes caught by tests first, plus a dedicated **15 s video chapter** so it reads as an engineering workflow story rather than plain autocomplete.
+**The prompt** (verbatim in `.junie/prompt.md`). One real, small accessibility gap in the game flow
+(attract → 6 rounds → score → initials → leaderboard), the smallest safe fix, no new dependencies /
+DOM-id changes / test-count changes / doc edits, verified with `node --test tests/unit.test.mjs` and
+`python3 tests/static_checks.py` (not the Playwright suite).
 
-A template for the Devpost **Tooling explanation** field is in `docs/SUBMISSION.md` §7.
+**The gap Junie found.** Keyboard and switch users could start a session from the attract screen and
+drive the summary, initials and leaderboard screens — but during the six play rounds `Space`/`Enter`
+did nothing: no early-click nudge during READY/WATCH and no way to make a call during NOW. A
+keyboard-only player could start a game and never score.
+
+**The change (+14 lines, `js/main.js` → `onKeyDown`; `.junie/change.diff`).**
+
+- `COUNT` / `SHOW`: `Space`/`Enter` shows the same non-consuming `TOO EARLY — WAIT UNTIL THEY VANISH`
+  toast as an early mouse click.
+- `AIM`: `Space`/`Enter` calls `commitRound(game.pointer)` — the call lands on the last pointer
+  position (virtual centre `800,450` if the pointer never moved) and is scored by distance to the
+  centroid exactly like a click.
+
+**Review and verification.**
+
+| Step | Result |
+| --- | --- |
+| Diff review | read in full; kept unchanged; +14 lines, no dependency, no DOM-id / test-count / doc change |
+| Junie’s own run (in-session) | `node --test tests/unit.test.mjs` 60/60 · `python3 tests/static_checks.py` 19/19 |
+| Owner re-run after the session | `python3 tests/run_all.py` → static 19/19 · unit 60/60 · E2E 93/93, 0 console errors, 0 external requests. One intermediate E2E run tripped a pre-existing timing race in the `live combo HUD` read (`#hud-combo` is read right after the state flips, before the next animation frame paints; this change does not touch the HUD) and the immediate re-run passed 93/93 |
+| Keyboard probe (`.junie/keyboard_probe.py`, headless Chromium) | 9/9: Enter on attract starts the session · Space during WATCH nudges without committing · Space during NOW commits at 800,450 and is scored by distance (402 px) · HUD shows the committed score · 0 console errors |
+
+**What was not done.** No GUI JetBrains IDE (Rider / WebStorm) ran, so there is no `.idea/` folder
+and no IDE screenshot, and this document does not claim an IDE session, an Air session or the IDE
+timeline suggested in earlier drafts. What is real is the headless Junie session above and its
+evidence in `.junie/`.
 
 ---
 
@@ -126,6 +155,9 @@ A template for the Devpost **Tooling explanation** field is in `docs/SUBMISSION.
 - All sound is synthesised at runtime; there is not a single audio file in the repository.
 - Zero external network requests; all 126 requests in the E2E run were same-origin.
 - 60 unit tests and 93 browser checks pass in one command, with no console or page errors.
+- The JetBrains AI Coding Agent Junie (CLI 26.9.7, JetBrains AI Ultimate licence) ran headless on the
+  repository on 2026-12-28 and fixed one keyboard-accessibility gap in the play rounds; prompt,
+  transcript, diff and probe are in `.junie/` (§5).
 - The leaderboard is sanitised on write and on read, capped at the top 10, and never leaves the machine.
 - The map, enemy shapes and wording are original; “Cloud9 × JetBrains” appears only as a text label.
 

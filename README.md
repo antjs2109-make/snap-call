@@ -14,7 +14,7 @@ Enemies flash on a tactical map for half a second and vanish. Click where they w
 
 > **Status (v1.1.0, 2026-12-21; re-verified 2026-12-23; published 2026-12-28):** playable end-to-end with zero dependencies, zero build and zero network calls.
 > Verified in a real headless Chromium: **60/60 unit tests · 93/93 E2E checks · 19/19 static checks PASS · 0 console errors · 0 external requests**.
-> Official re-check 2026-12-23 23:52 KST: deadline 2027-01-13 04:00 KST unchanged · 5,357 participants · $25,000 pool · Category 3: *“Rider is highly recommended”* · at least one JetBrains tool (IDE / Air / Junie) must be genuinely used — **JetBrains licence codes received 2026-12-25; the JetBrains session is not done yet** (§8).
+> Official re-check 2026-12-23 23:52 KST: deadline 2027-01-13 04:00 KST unchanged · 5,357 participants · $25,000 pool · Category 3: *“Rider is highly recommended”* · at least one JetBrains tool (IDE / Air / Junie) must be genuinely used — **JetBrains licence codes received 2026-12-25, both redeemed 2026-12-28; the JetBrains AI Coding Agent Junie (CLI 26.9.7, JetBrains AI Ultimate licence) ran headless on this repo on 2026-12-28 — `.junie/` holds the prompt, transcript, diff and probe (§8)**.
 > Submission pack: [`docs/SUBMISSION.md`](docs/SUBMISSION.md) · **final Devpost copy: [`docs/SUBMISSION_FINAL.md`](docs/SUBMISSION_FINAL.md)** · demo video script: [`docs/DEMO_VIDEO_SCRIPT.md`](docs/DEMO_VIDEO_SCRIPT.md) · architecture image: [`docs/architecture.png`](docs/architecture.png) (`docs/architecture.svg`) · AI workflow story: [`AI_SHOWCASE.md`](AI_SHOWCASE.md) · Screenshots: `docs/shot*.png`.
 
 ---
@@ -158,6 +158,7 @@ cloud9-snap-call/
 │  │  ├─ leaderboard.js     # top 10 in localStorage, sanitised on read, record flag
 │  │  └─ settings.js        # mute preference
 │  └─ ui/views.js           # leaderboard rows, score chips, initials keypad
+├─ .junie/                  # JetBrains Junie CLI session evidence (prompt, transcript, diff, keyboard probe)
 ├─ fonts/                   # subsetted OFL faces + license
 ├─ docs/                    # screenshots + SUBMISSION.md (Devpost pack)
 ├─ tests/
@@ -227,7 +228,7 @@ Screenshots (1600 × 900, from the run above; seeded with 8 demo scores so the b
 - **Sound** is deliberately minimal. A recorded ambience loop would need a licensed asset — the current version needs none.
 - **Desktop build** (Tauri + Rider) is a stretch goal, not implemented.
 - **Language** is English-first with a Korean line on the attract and portrait screens; a full KO/EN toggle is not implemented.
-- **JetBrains tool use** is a **submission requirement** (Stage 1 pass/fail): at least one JetBrains tool — a JetBrains IDE (**Rider** is the organisers' recommendation for Category 3; **WebStorm** is the natural fit for this JS project), **JetBrains Air**, or **Junie** — must actually be used, with `.idea/`, `.junie/`, `.air/` committed as encouraged evidence. Not done yet: the build happened in a headless sandbox outside JetBrains IDEs. The licences come from Devpost registration (codes by email within 5 business days). See `docs/SUBMISSION.md` §7 and §10.
+- **JetBrains tool use** (submission requirement, Stage 1 pass/fail) — **done 2026-12-28.** The JetBrains tool used is the **JetBrains AI Coding Agent Junie** (Junie CLI 26.9.7, `@jetbrains/junie`, Node 22), run non-interactively on this repository under the hackathon’s JetBrains AI Ultimate licence (both codes redeemed 2026-12-28: All Products Pack, then AI Ultimate; active through 2027-02-28). One headless session (`session-261228-220237-mhei`, 2026-12-28 22:02–22:05 KST) found a keyboard-accessibility gap in the play rounds and fixed it in `js/main.js` (`onKeyDown`, +14 lines: Space/Enter now nudges during the flash like a click and commits a call during NOW at the pointer position). Prompt, full transcript, diff and the 9/9 headless-Chromium keyboard probe are in [`.junie/`](.junie/README.md). No GUI JetBrains IDE (Rider/WebStorm) ran in this sandbox, so `.idea/` and IDE screenshots do not exist and are not claimed. See `docs/SUBMISSION_FINAL.md` Field 6 and `AI_SHOWCASE.md` §5.
 - **Public publish / demo video / Devpost submission:** the repository is public and the game is live on GitHub Pages (2026-12-28); the demo video and the Devpost submission are still pending. See `docs/SUBMISSION.md` §10.
 
 ---

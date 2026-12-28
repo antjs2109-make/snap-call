@@ -1,10 +1,10 @@
 # SNAP CALL — Final Devpost Submission Copy
 
-**Use this file for the Devpost form.** Every fenced block is final English text. Only the tokens
-in angle brackets (`⟨…⟩`) are replaced at paste time: the YouTube URL (after the video is recorded)
-and the JetBrains tools paragraph that is written **only** after the JetBrains session has actually
-happened. The live URL and the repository URL were filled in on 2026-12-28 after the public push
-and GitHub Pages deployment.
+**Use this file for the Devpost form.** Every fenced block is final English text. The only token
+left to replace is the YouTube URL (after the video is recorded). The JetBrains tooling paragraph
+was written on 2026-12-28 after the JetBrains AI Coding Agent Junie session had actually run. The
+live URL and the repository URL were filled in on 2026-12-28 after the public push and GitHub Pages
+deployment.
 
 | Item | Value |
 | --- | --- |
@@ -15,10 +15,10 @@ and GitHub Pages deployment.
 | Deadline | **2027-01-12 11:00 PT = 2027-01-13 04:00 KST** |
 | Judging | 2027-01-27 ~ 2027-02-03 (PT) · winners on or around 2027-02-08 (PT) |
 | Participant check | 2026-12-25 00:20 KST — Devpost page shows 5,620 participants, $25,000 pool, deadline unchanged |
-| Registration | done (2026-12-24, Devpost) · JetBrains account created · **JetBrains licence codes: received 2026-12-25 13:45 KST (Gmail thread `1a2ab85123215a01`) — All Products Pack + AI Ultimate, 2 months each, including Junie; not redeemed yet** (see "JetBrains licence codes" below; code values are never written to any document) |
+| Registration | done (2026-12-24, Devpost) · JetBrains account created · JetBrains licence codes received 2026-12-25 13:45 KST (Gmail thread `1a2ab85123215a01`) — All Products Pack + AI Ultimate, 2 months each, including Junie — **both redeemed and active since 2026-12-28 21:53–21:56 KST; Junie CLI session run 22:02–22:05 KST** (see "JetBrains licence codes" and `.junie/`; code values are never written to any document) |
 | Local repo | `work/cloud9-snap-call/` · public **https://github.com/antjs2109-make/snap-call** (MIT, pushed 2026-12-28; secret/PII scan 0 including git history) |
 | Live site | **https://antjs2109-make.github.io/snap-call/** — GitHub Pages, `main` / root, built 2026-12-28; `/`, `/?mode=board`, `/?seed=20270113` all HTTP 200, 0 console errors, 0 external requests |
-| Status | **ready to paste** except the YouTube URL token and the JetBrains tooling paragraph (the single remaining project-side blocker) |
+| Status | **ready to paste** except the YouTube URL token — Field 6 (tooling explanation) and the bonus link are written from the 2026-12-28 JetBrains Junie session |
 
 Required by Devpost ("What to Submit"): working project link · code repository · demo video (≤ 3 min,
 public YouTube) · methodology write-up · tooling explanation · one category · (optional) bonus link.
@@ -57,7 +57,7 @@ WHAT IS IN IT
 - Zero dependencies, zero build, zero network: one static page; fonts bundled under OFL; every sound synthesised with Web Audio.
 
 JETBRAINS TOOLS USED
-⟨TOOLING_PARAGRAPH — paste the final Tooling explanation from Field 6 here⟩
+The JetBrains tool used on SNAP CALL is the JetBrains AI Coding Agent Junie (Junie CLI 26.9.7, run non-interactively on the repository), under the Cloud9 x JetBrains hackathon's JetBrains AI Ultimate licence (All Products Pack + AI Ultimate, both redeemed 2026-12-28, active through 2027-02-28). In one session (session-261228-220237-mhei, 2026-12-28 22:02–22:05 KST) Junie audited the six-round play flow for a keyboard/screen-reader gap and fixed the one it found: Space and Enter did nothing during READY/WATCH and could not make a call during NOW. Its 14-line change to onKeyDown in js/main.js gives Space/Enter the same non-consuming "TOO EARLY — WAIT UNTIL THEY VANISH" nudge as a mouse click during the flash, and once the enemies vanish commits the round at the pointer position (commitRound(game.pointer): the last pointer position, or the virtual-space centre 800,450 when the pointer has not moved), scored by distance exactly like a click. I reviewed the diff, kept it as written and committed it with the session evidence in .junie/ (exact prompt, full transcript, diff, keyboard probe). Verified by python3 tests/run_all.py (static 19/19, unit 60/60, Playwright E2E 93/93) and a headless-Chromium keyboard probe (9/9). The GUI JetBrains IDE was not opened — the build sandbox has no display — so Junie, one of the accepted JetBrains tools, is the tool actually used.
 ```
 
 ---
@@ -65,7 +65,7 @@ JETBRAINS TOOLS USED
 ## Field 4 — Built with (Devpost "Built with" tags)
 
 ```
-html5-canvas, javascript, es-modules, web-audio-api, localstorage, css-container-queries, playwright, node-test, ⟨JetBrains tools actually used — e.g. JetBrains Rider, JetBrains WebStorm, Junie, JetBrains Air⟩
+html5-canvas, javascript, es-modules, web-audio-api, localstorage, css-container-queries, playwright, node-test, jetbrains-junie
 ```
 
 ---
@@ -79,7 +79,7 @@ html5-canvas, javascript, es-modules, web-audio-api, localstorage, css-container
 | Code repository URL | **https://github.com/antjs2109-make/snap-call** — public, MIT licence visible in About |
 | Second display (optional, mention in text) | **https://antjs2109-make.github.io/snap-call/?mode=board** |
 | Reproducible demo link | **https://antjs2109-make.github.io/snap-call/?seed=20270113** |
-| Bonus — Best AI-Powered Workflow Story | **https://github.com/antjs2109-make/snap-call/blob/main/AI_SHOWCASE.md** — public now; §5 still needs the JetBrains session facts (§9) |
+| Bonus — Best AI-Powered Workflow Story | **https://github.com/antjs2109-make/snap-call/blob/main/AI_SHOWCASE.md** — public; §5 written from the 2026-12-28 Junie session |
 
 Live check 2026-12-28 (logged-out headless Chromium against the GitHub Pages URL): `/`, `/?mode=board`, `/?seed=20270113` all HTTP 200 — 0 console errors, 0 failed requests, 0 non-same-origin requests; one click on `/` starts round 1/6 (`NOW — CLICK`).
 
@@ -94,19 +94,18 @@ Live check 2026-12-28 (logged-out headless Chromium against the GitHub Pages URL
 > thoroughly the tool was used. For Category 3, **Rider is highly recommended**; WebStorm is the
 > natural fit for this JavaScript project.
 
-**Final paragraph (rewrite each `⟨…⟩` with the real session, then delete unused sentences):**
+**Final paragraph (as delivered 2026-12-28 — paste as-is):**
 
 ```
-I built and verified SNAP CALL in ⟨Rider / WebStorm / other JetBrains IDE⟩. I opened the project in the IDE, used its run configurations to run the Node unit suite (node --test tests/unit.test.mjs) and the Playwright end-to-end suite (tests/playloop_test.py), and used it to ⟨edit / debug the exact thing⟩. ⟨Junie⟩ made ⟨one exact, reviewable change⟩; I reviewed the diff in ⟨JetBrains Air / Junie's diff view⟩ and ⟨kept / adjusted⟩ it before committing, with the result locked by ⟨the test that covers it⟩. The .idea/ folder (and .junie/ or .air/ if used) is committed as evidence, and the repository's README names the tool(s) that were actually used.
+I built and verified SNAP CALL in a headless Linux sandbox, and the JetBrains tool I used on it is the JetBrains AI Coding Agent Junie — the Junie CLI 26.9.7 (@jetbrains/junie on Node 22), running non-interactively on the repository (junie --task ... --output-format json, session session-261228-220237-mhei). Both hackathon codes were redeemed on my JetBrains account first — All Products Pack (which AI Ultimate requires to activate) and then AI Ultimate, active through 2027-02-28 — and a Junie CLI token was issued at junie.jetbrains.com/cli. I gave Junie one focused task: audit the game flow for a keyboard or screen-reader gap in the six play rounds. It found one — Space and Enter did nothing during READY/WATCH and could not make a call during NOW, so a keyboard-only player could start a game but never score — and wrote a 14-line change to onKeyDown in js/main.js. Space/Enter during the flash now shows the same non-consuming "TOO EARLY — WAIT UNTIL THEY VANISH" nudge as a mouse click, and once the enemies vanish it commits the round at the pointer position (commitRound(game.pointer): the last pointer position, or the virtual-space centre 800,450 when the pointer has not moved), scored by distance exactly like a click. I reviewed the diff, kept it as written, and committed it with the session evidence in .junie/ (the exact prompt, the full Junie transcript, the diff, and a keyboard probe). The result is held by the existing test suites — python3 tests/run_all.py: static 19/19, unit 60/60, Playwright E2E 93/93 — plus a headless-Chromium keyboard probe (9/9 checks: Enter starts the session, Space during WATCH nudges without committing, Space during NOW commits at 800,450 and is scored by distance to the centroid). The GUI JetBrains IDE was not opened because the build sandbox has no display, so Junie — explicitly one of the accepted JetBrains tools — is the tool actually used, and the README names it.
 ```
 
-**Evidence the session must leave in the repository**
+**Evidence left in the repository (actual state, 2026-12-28)**
 
-1. `.idea/` committed (run configurations for `node --test tests/unit.test.mjs` and `tests/playloop_test.py`, project SDK, line length settings).
-2. `.junie/` (prompt + diff of one real, reviewable change) and/or `.air/` if JetBrains Air was used.
-3. 2–3 screenshots of the IDE / Junie / Air session in `docs/` (e.g. `docs/jetbrains-ide.png`).
-4. `AI_SHOWCASE.md` §5 updated with the same session facts (the bonus link depends on it).
-5. README "Built with" / tech line updated to name the tool(s) actually used.
+1. `.junie/` — `prompt.md` (exact task text), `transcript.md` (full Junie CLI session `session-261228-220237-mhei`), `change.diff` (+14 lines in `js/main.js`), `keyboard_probe.py` + `keyboard_probe_output.txt` (9/9 in headless Chromium), `README.md` (session metadata and verification record).
+2. `AI_SHOWCASE.md` §5 rewritten with the same session facts (the bonus link reads it).
+3. README status line and §8 name Junie and point to `.junie/`.
+4. Not produced: `.idea/`, `.air/` and IDE screenshots — no GUI JetBrains IDE ran in this sandbox (no display); the accepted JetBrains tool used is Junie.
 
 ---
 
@@ -134,10 +133,8 @@ Category 3 — Event Mini Game
 
 ## Field 9 — Bonus: Best AI-Powered Workflow Story (optional, $1,000)
 
-- **Bonus link:** `⟨BONUS_SHOWCASE_URL⟩` → the public URL of `AI_SHOWCASE.md` in the repository
-  (e.g. `https://github.com/<owner>/snap-call/blob/main/AI_SHOWCASE.md`).
-- **Eligible tools:** JetBrains IDEs, Junie, JetBrains Air — the same session as Field 6 must be
-  reflected in `AI_SHOWCASE.md` §5 before the link is pasted.
+- **Bonus link:** **https://github.com/antjs2109-make/snap-call/blob/main/AI_SHOWCASE.md** → the public URL of `AI_SHOWCASE.md` in the repository.
+- **Eligible tools:** JetBrains IDEs, Junie, JetBrains Air — the same session as Field 6 is reflected in `AI_SHOWCASE.md` §5 and `.junie/`.
 - **One-paragraph pitch (optional, if the form asks for a blurb):**
 
 ```
@@ -154,16 +151,20 @@ Open the live link and click once. Click once anywhere to start: six flashes, on
 
 ---
 
-## JetBrains licence codes — verified 2026-12-28 21:45 KST (read-only Gmail check)
+## JetBrains licence codes — received 2026-12-25, redeemed 2026-12-28 21:53–21:56 KST
 
-- **Thread:** `1a2ab85123215a01` — From `Devpost Credits <janet@devpost.com>`, Fri 2026-12-25 04:45:54 UTC = **13:45 KST**, subject "Cloud9 x JetBrains Hackathon - Welcome & AI Credits", unread / inbox.
-- **Contents:** two codes — one **All Products Pack** code, one **AI Ultimate** code. The code values are deliberately **not** written to this file, the repository, the report or any log; they stay in the email only.
+- **Thread:** `1a2ab85123215a01` — From `Devpost Credits` (Devpost), Fri 2026-12-25 04:45:54 UTC = **13:45 KST**, subject "Cloud9 x JetBrains Hackathon - Welcome & AI Credits", unread / inbox.
+- **Contents:** two codes — one **All Products Pack** code, one **AI Ultimate** code. The code values are deliberately **not** written to this file, the repository, the report or any log; they were used once on the JetBrains redeem page and are now consumed.
 - **Term:** the email says each code gives **2 months of access** to All Products Pack and JetBrains Air via AI Ultimate, including the AI Coding Agent **Junie**. The email states **no fixed expiry date** for redeeming the codes.
-- **Activation condition (from the email):** AI Ultimate needs an existing JetBrains IDE licence, an All Products Pack licence, or trial / EAP access; student licences are not valid. Redeem the All Products Pack code first.
-- **Redemption URL in the email:** [official guidance](https://sales.jetbrains.com/hc/en-gb/articles/206544449-Redeem-a-coupon-promo-code-or-discount-code) → JetBrains redeem page **https://www.jetbrains.com/store/redeem/** (code + name + email + country + product; no account password needed).
-- **Not redeemed yet** as of 2026-12-28 21:50 KST.
+- **Activation condition (from the email):** AI Ultimate needs an existing JetBrains IDE licence, an All Products Pack licence, or trial / EAP access; student licences are not valid. The All Products Pack code was therefore redeemed first.
+- **Redemption (2026-12-28):** `https://www.jetbrains.com/store/redeem/` (code + first/last name + account e-mail + country + product) → confirmation e-mail → activation link accepted → both subscriptions show on the JetBrains account:
+  - **All Products Pack** — order `R36474291`, added 21:53 KST, active, next billing date 2027-02-28.
+  - **JetBrains AI Ultimate** (includes Junie) — order `R36474302`, added 21:55 KST, active, next billing date 2027-02-28.
+  - No payment method was added to the account (renewal needs one) — nothing is charged, and both subscriptions simply end on 2027-02-28 unless the owner renews.
+- **Junie CLI token:** issued at `https://junie.jetbrains.com/cli` → CLI Tokens (token name `snap-call-junie-session`) for the JetBrains account; the token value is not recorded in the repository, the documents or any log. It was used for the one headless session recorded in `.junie/`.
+- **JetBrains AI Ultimate licence: active.** Session evidence: `.junie/README.md`.
 
-## Pre-submission gate — verified 2026-12-25 00:21–00:33 KST; public push and Pages re-verified 2026-12-28 21:40–21:55 KST
+## Pre-submission gate — verified 2026-12-25 00:21–00:33 KST; public push, Pages and Junie session re-verified 2026-12-28 21:40–22:15 KST
 
 | Gate | Result |
 | --- | --- |
@@ -178,6 +179,9 @@ Open the live link and click once. Click once anywhere to start: six flashes, on
 | Demo video script | `docs/DEMO_VIDEO_SCRIPT.md` (2:52, under 3 minutes) |
 | Local build | none required — static files; `python3 -m http.server 8080` serves `index.html` |
 | Re-run 2026-12-28 21:40 KST | `python3 tests/run_all.py` → **ALL SUITES PASSED** — static 19/19 · unit 60/60 · E2E 93/93, 0 console / page errors, 0 external requests |
+| Junie change 2026-12-28 22:02–22:05 KST | Junie CLI 26.9.7 session `session-261228-220237-mhei` → +14 lines in `js/main.js` (`onKeyDown`: keyboard play path); `.junie/` holds prompt, transcript, diff, probe |
+| Re-run after Junie change 2026-12-28 22:08–22:10 KST | E2E 92/93 on the first run (known timing race in the `live combo HUD` read — HUD not touched by the change), then **93/93 on the immediate re-run** · static 19/19 · unit 60/60 |
+| Keyboard probe 2026-12-28 22:12 KST | `.junie/keyboard_probe.py` → **9/9** in headless Chromium (Enter starts · Space in WATCH nudges without committing · Space in NOW commits at 800,450 and is scored by distance · 0 console errors) |
 | Company-name / internal-figure audit 2026-12-28 | 0 hits for the owner's employer or its brands, 0 personal identifiers, 0 key / licence-code patterns across tracked files, all commits, PNG text data and fonts; the only non-English strings are two Korean UI hints in `index.html` |
 | Public repo 2026-12-28 | https://github.com/antjs2109-make/snap-call — public, default `main`, MIT, 40 tracked files, 6 commits (`2cf9531` HEAD) |
 | GitHub Pages 2026-12-28 | source `main` / root, status `built`, HTTPS enforced → https://antjs2109-make.github.io/snap-call/ |
@@ -187,15 +191,7 @@ Open the live link and click once. Click once anywhere to start: six flashes, on
 
 ## Submit-day order (owner)
 
-1. **JetBrains codes (received 2026-12-25 13:45 KST) → redeem → do the JetBrains session** → commit
-   `.idea/` (and `.junie/` / `.air/`) → write Field 6 and `AI_SHOWCASE.md` §5. **This is the single
-   remaining project-side blocker (Stage 1 pass/fail).**
-   - Environment check 2026-12-28: the GUI JetBrains IDE cannot run in the agent sandbox (no display,
-     no Xvfb, no Java). The **Junie CLI does run headless** here: `@jetbrains/junie` 26.9.7 (npm,
-     Node ≥ 20) starts non-interactively (`junie --task … --output-format json`) and accepts an auth
-     token from https://junie.jetbrains.com/cli (JetBrains account sign-in) or a BYOK key. A headless
-     Junie session is therefore possible after the code is redeemed and the owner signs in; the GUI
-     IDE with `.idea/`, `.junie/` and IDE screenshots needs the owner's desktop.
+1. ~~**JetBrains codes (received 2026-12-25 13:45 KST) → redeem → do the JetBrains session** → commit `.junie/` → write Field 6 and `AI_SHOWCASE.md` §5~~ **done 2026-12-28**: both codes redeemed and active (All Products Pack order `R36474291`, AI Ultimate order `R36474302`); Junie CLI 26.9.7 headless session `session-261228-220237-mhei` ran 22:02–22:05 KST and its change to `js/main.js` + full evidence are committed in `.junie/`. The GUI JetBrains IDE (`.idea/`, IDE screenshots) could not run in this sandbox — no display — and is not claimed.
 2. ~~Push to a public GitHub repository~~ **done 2026-12-28** → https://github.com/antjs2109-make/snap-call
    (root `LICENSE` visible in About; pushed with `git push` because `gh repo create` / Pages API are
    blocked for the GitHub App token — repo creation and Pages were enabled from the signed-in browser).

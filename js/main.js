@@ -483,6 +483,20 @@ function onKeyDown(ev) {
         startSession();
       }
       break;
+    case STATES.COUNT:
+    case STATES.SHOW:
+      if (key === " " || key === "Enter") {
+        ev.preventDefault();
+        game.earlyClicks += 1;
+        showToast("TOO EARLY — WAIT UNTIL THEY VANISH", CONFIG.EARLY_CLICK_MS);
+      }
+      break;
+    case STATES.AIM:
+      if (key === " " || key === "Enter") {
+        ev.preventDefault();
+        commitRound(game.pointer);
+      }
+      break;
     case STATES.INITIALS:
       if (lower === "enter") {
         ev.preventDefault();

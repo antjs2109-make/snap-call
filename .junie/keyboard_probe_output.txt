@@ -1,0 +1,11 @@
+PASS attract state before any input — attract
+PASS Enter on attract starts the session — 
+PASS Space during SHOW does not commit the round — show
+PASS Space during SHOW shows the early nudge — 'TOO EARLY — WAIT UNTIL THEY VANISH' earlyClicks=1
+PASS Space during AIM commits the round — feedback
+PASS keyboard call lands on the default pointer position (800,450) in virtual space — {'x': 800, 'y': 450, 'inside': False}
+PASS keyboard call is scored by distance to the centroid — distancePx=402 expected≈401.5
+PASS HUD shows the committed score — score=300 points=300
+PASS no console / page errors — []
+
+PROBE: 9/9 passed
