@@ -183,7 +183,7 @@ Open the live link and click once. Click once anywhere to start: six flashes, on
 | Re-run after Junie change 2026-12-28 22:08–22:10 KST | E2E 92/93 on the first run (known timing race in the `live combo HUD` read — HUD not touched by the change), then **93/93 on the immediate re-run** · static 19/19 · unit 60/60 |
 | Keyboard probe 2026-12-28 22:12 KST | `.junie/keyboard_probe.py` → **9/9** in headless Chromium (Enter starts · Space in WATCH nudges without committing · Space in NOW commits at 800,450 and is scored by distance · 0 console errors) |
 | Company-name / internal-figure audit 2026-12-28 | 0 hits for the owner's employer or its brands, 0 personal identifiers, 0 key / licence-code patterns across tracked files, all commits, PNG text data and fonts; the only non-English strings are two Korean UI hints in `index.html` |
-| Public repo 2026-12-28 | https://github.com/antjs2109-make/snap-call — public, default `main`, MIT, 40 tracked files, 6 commits (`2cf9531` HEAD) |
+| Public repo 2026-12-28 | https://github.com/antjs2109-make/snap-call — public, default `main`, MIT, 46 tracked files, 12 commits (Junie session commit `db8e7fc` added `.junie/`) |
 | GitHub Pages 2026-12-28 | source `main` / root, status `built`, HTTPS enforced → https://antjs2109-make.github.io/snap-call/ |
 | Live-page check 2026-12-28 | `/`, `/?mode=board`, `/?seed=20270113` HTTP 200; headless Chromium: 0 console errors, 0 failed requests, 0 non-same-origin requests; click starts round 1/6 |
 
