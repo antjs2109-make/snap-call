@@ -1,9 +1,10 @@
 # SNAP CALL — Final Devpost Submission Copy
 
 **Use this file for the Devpost form.** Every fenced block is final English text. Only the tokens
-in angle brackets (`⟨…⟩`) are replaced at paste time: three URLs that exist after publishing, and
-the JetBrains tools paragraph that is written **only** after the JetBrains session has actually
-happened.
+in angle brackets (`⟨…⟩`) are replaced at paste time: the YouTube URL (after the video is recorded)
+and the JetBrains tools paragraph that is written **only** after the JetBrains session has actually
+happened. The live URL and the repository URL were filled in on 2026-12-28 after the public push
+and GitHub Pages deployment.
 
 | Item | Value |
 | --- | --- |
@@ -14,9 +15,10 @@ happened.
 | Deadline | **2027-01-12 11:00 PT = 2027-01-13 04:00 KST** |
 | Judging | 2027-01-27 ~ 2027-02-03 (PT) · winners on or around 2027-02-08 (PT) |
 | Participant check | 2026-12-25 00:20 KST — Devpost page shows 5,620 participants, $25,000 pool, deadline unchanged |
-| Registration | done (2026-12-24, Devpost) · JetBrains account created · **JetBrains licence codes: awaiting email (expected ≈ 2026-12-31 – 2027-01-04)** |
-| Local repo | `work/cloud9-snap-call/` (MIT, no remote yet; secret/PII scan 0 including git history) |
-| Status | **ready to paste** except the 3 URL tokens and the JetBrains tooling paragraph (the single remaining project-side blocker) |
+| Registration | done (2026-12-24, Devpost) · JetBrains account created · **JetBrains licence codes: received 2026-12-25 13:45 KST (Gmail thread `1a2ab85123215a01`) — All Products Pack + AI Ultimate, 2 months each, including Junie; not redeemed yet** (see "JetBrains licence codes" below; code values are never written to any document) |
+| Local repo | `work/cloud9-snap-call/` · public **https://github.com/antjs2109-make/snap-call** (MIT, pushed 2026-12-28, `main` @ `2cf9531`; secret/PII scan 0 including git history) |
+| Live site | **https://antjs2109-make.github.io/snap-call/** — GitHub Pages, `main` / root, built 2026-12-28; `/`, `/?mode=board`, `/?seed=20270113` all HTTP 200, 0 console errors, 0 external requests |
+| Status | **ready to paste** except the YouTube URL token and the JetBrains tooling paragraph (the single remaining project-side blocker) |
 
 Required by Devpost ("What to Submit"): working project link · code repository · demo video (≤ 3 min,
 public YouTube) · methodology write-up · tooling explanation · one category · (optional) bonus link.
@@ -73,13 +75,13 @@ html5-canvas, javascript, es-modules, web-audio-api, localstorage, css-container
 | Devpost field | Value |
 | --- | --- |
 | Demo video (public YouTube, up to 3 minutes) | `⟨YOUTUBE_VIDEO_URL⟩` — script: `docs/DEMO_VIDEO_SCRIPT.md` (ends 2:52) |
-| Live / working project URL | `⟨LIVE_URL⟩` — GitHub Pages or any static host, e.g. `https://<owner>.github.io/snap-call/` |
-| Code repository URL | `⟨GITHUB_REPO_URL⟩` — repository root of `work/cloud9-snap-call/`, root `LICENSE` visible in About |
-| Second display (optional, mention in text) | `⟨LIVE_URL⟩?mode=board` |
-| Reproducible demo link | `⟨LIVE_URL⟩?seed=20270113` |
-| Bonus — Best AI-Powered Workflow Story | `⟨BONUS_SHOWCASE_URL⟩` — public URL of `AI_SHOWCASE.md` after §5 is updated (§9) |
+| Live / working project URL | **https://antjs2109-make.github.io/snap-call/** — GitHub Pages (`main` / root), HTTP 200 verified 2026-12-28 |
+| Code repository URL | **https://github.com/antjs2109-make/snap-call** — public, MIT licence visible in About |
+| Second display (optional, mention in text) | **https://antjs2109-make.github.io/snap-call/?mode=board** |
+| Reproducible demo link | **https://antjs2109-make.github.io/snap-call/?seed=20270113** |
+| Bonus — Best AI-Powered Workflow Story | **https://github.com/antjs2109-make/snap-call/blob/main/AI_SHOWCASE.md** — public now; §5 still needs the JetBrains session facts (§9) |
 
-After publishing, check logged out: `/`, `/?mode=board`, `/?seed=20270113` all load with 0 console errors.
+Live check 2026-12-28 (logged-out headless Chromium against the GitHub Pages URL): `/`, `/?mode=board`, `/?seed=20270113` all HTTP 200 — 0 console errors, 0 failed requests, 0 non-same-origin requests; one click on `/` starts round 1/6 (`NOW — CLICK`).
 
 ---
 
@@ -152,7 +154,16 @@ Open the live link and click once. Click once anywhere to start: six flashes, on
 
 ---
 
-## Pre-submission gate — verified 2026-12-25 00:21–00:33 KST
+## JetBrains licence codes — verified 2026-12-28 21:45 KST (read-only Gmail check)
+
+- **Thread:** `1a2ab85123215a01` — From `Devpost Credits <janet@devpost.com>`, Fri 2026-12-25 04:45:54 UTC = **13:45 KST**, subject "Cloud9 x JetBrains Hackathon - Welcome & AI Credits", unread / inbox.
+- **Contents:** two codes — one **All Products Pack** code, one **AI Ultimate** code. The code values are deliberately **not** written to this file, the repository, the report or any log; they stay in the email only.
+- **Term:** the email says each code gives **2 months of access** to All Products Pack and JetBrains Air via AI Ultimate, including the AI Coding Agent **Junie**. The email states **no fixed expiry date** for redeeming the codes.
+- **Activation condition (from the email):** AI Ultimate needs an existing JetBrains IDE licence, an All Products Pack licence, or trial / EAP access; student licences are not valid. Redeem the All Products Pack code first.
+- **Redemption URL in the email:** [official guidance](https://sales.jetbrains.com/hc/en-gb/articles/206544449-Redeem-a-coupon-promo-code-or-discount-code) → JetBrains redeem page **https://www.jetbrains.com/store/redeem/** (code + name + email + country + product; no account password needed).
+- **Not redeemed yet** as of 2026-12-28 21:50 KST.
+
+## Pre-submission gate — verified 2026-12-25 00:21–00:33 KST; public push and Pages re-verified 2026-12-28 21:40–21:55 KST
 
 | Gate | Result |
 | --- | --- |
@@ -166,16 +177,30 @@ Open the live link and click once. Click once anywhere to start: six flashes, on
 | Architecture summary image | `docs/architecture.svg` + `docs/architecture.png` |
 | Demo video script | `docs/DEMO_VIDEO_SCRIPT.md` (2:52, under 3 minutes) |
 | Local build | none required — static files; `python3 -m http.server 8080` serves `index.html` |
+| Re-run 2026-12-28 21:40 KST | `python3 tests/run_all.py` → **ALL SUITES PASSED** — static 19/19 · unit 60/60 · E2E 93/93, 0 console / page errors, 0 external requests |
+| Company-name / internal-figure audit 2026-12-28 | 0 hits for the owner's employer or its brands, 0 personal identifiers, 0 key / licence-code patterns across tracked files, all commits, PNG text data and fonts; the only non-English strings are two Korean UI hints in `index.html` |
+| Public repo 2026-12-28 | https://github.com/antjs2109-make/snap-call — public, default `main`, MIT, 40 tracked files, 6 commits (`2cf9531` HEAD) |
+| GitHub Pages 2026-12-28 | source `main` / root, status `built`, HTTPS enforced → https://antjs2109-make.github.io/snap-call/ |
+| Live-page check 2026-12-28 | `/`, `/?mode=board`, `/?seed=20270113` HTTP 200; headless Chromium: 0 console errors, 0 failed requests, 0 non-same-origin requests; click starts round 1/6 |
 
 ---
 
 ## Submit-day order (owner)
 
-1. JetBrains licence codes arrive (≈ 2026-12-31 – 2027-01-04) → do the JetBrains session → commit
-   `.idea/` (and `.junie/` / `.air/`) → write Field 6 and `AI_SHOWCASE.md` §5.
-2. Push `work/cloud9-snap-call/` to a public GitHub repository (root `LICENSE` visible in About).
-3. Enable GitHub Pages (or any static host); check `/`, `/?mode=board`, `/?seed=20270113` logged out.
-4. Record the demo video with `docs/DEMO_VIDEO_SCRIPT.md`, upload to YouTube as **Public**, check
-   playback logged out, confirm duration < 3:00.
-5. Devpost → Submit project → Category 3 → paste Fields 1–10 → Submit by **2027-01-13 04:00 KST**.
+1. **JetBrains codes (received 2026-12-25 13:45 KST) → redeem → do the JetBrains session** → commit
+   `.idea/` (and `.junie/` / `.air/`) → write Field 6 and `AI_SHOWCASE.md` §5. **This is the single
+   remaining project-side blocker (Stage 1 pass/fail).**
+   - Environment check 2026-12-28: the GUI JetBrains IDE cannot run in the agent sandbox (no display,
+     no Xvfb, no Java). The **Junie CLI does run headless** here: `@jetbrains/junie` 26.9.7 (npm,
+     Node ≥ 20) starts non-interactively (`junie --task … --output-format json`) and accepts an auth
+     token from https://junie.jetbrains.com/cli (JetBrains account sign-in) or a BYOK key. A headless
+     Junie session is therefore possible after the code is redeemed and the owner signs in; the GUI
+     IDE with `.idea/`, `.junie/` and IDE screenshots needs the owner's desktop.
+2. ~~Push to a public GitHub repository~~ **done 2026-12-28** → https://github.com/antjs2109-make/snap-call
+   (root `LICENSE` visible in About; pushed with `git push` because `gh repo create` / Pages API are
+   blocked for the GitHub App token — repo creation and Pages were enabled from the signed-in browser).
+3. ~~Enable GitHub Pages~~ **done 2026-12-28** → https://antjs2109-make.github.io/snap-call/ (`main` / root).
+4. **Owner:** record the demo video with `docs/DEMO_VIDEO_SCRIPT.md` (2:52, English voice-over), upload
+   to YouTube as **Public**, check playback logged out, confirm duration < 3:00 → fills `⟨YOUTUBE_VIDEO_URL⟩`.
+5. **Owner:** Devpost → Submit project → Category 3 → paste Fields 1–10 → Submit by **2027-01-13 04:00 KST**.
 6. Save the confirmation screenshot.
