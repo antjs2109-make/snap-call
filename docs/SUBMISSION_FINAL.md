@@ -16,7 +16,7 @@ and GitHub Pages deployment.
 | Judging | 2027-01-27 ~ 2027-02-03 (PT) · winners on or around 2027-02-08 (PT) |
 | Participant check | 2026-12-25 00:20 KST — Devpost page shows 5,620 participants, $25,000 pool, deadline unchanged |
 | Registration | done (2026-12-24, Devpost) · JetBrains account created · **JetBrains licence codes: received 2026-12-25 13:45 KST (Gmail thread `1a2ab85123215a01`) — All Products Pack + AI Ultimate, 2 months each, including Junie; not redeemed yet** (see "JetBrains licence codes" below; code values are never written to any document) |
-| Local repo | `work/cloud9-snap-call/` · public **https://github.com/antjs2109-make/snap-call** (MIT, pushed 2026-12-28, `main` @ `f0d2457`; secret/PII scan 0 including git history) |
+| Local repo | `work/cloud9-snap-call/` · public **https://github.com/antjs2109-make/snap-call** (MIT, pushed 2026-12-28; secret/PII scan 0 including git history) |
 | Live site | **https://antjs2109-make.github.io/snap-call/** — GitHub Pages, `main` / root, built 2026-12-28; `/`, `/?mode=board`, `/?seed=20270113` all HTTP 200, 0 console errors, 0 external requests |
 | Status | **ready to paste** except the YouTube URL token and the JetBrains tooling paragraph (the single remaining project-side blocker) |
 
